@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-11-26T09:37:20.482643Z",
+  "generated_at": "2026-11-26T22:59:32.452664Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_70e53371dbeb",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "primary_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "9d5076e88f56f7181159d0147f16fb146f439e61",
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "title_zh": null,
+          "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "title_original": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-26T11:37:17Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "9d5076e88f56f7181159d0147f16fb146f439e61",
+          "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "title_zh": null,
+          "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "title_original": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-11-26T11:37:17Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8387,
+      "importance": 0.8387,
+      "importance_score": 0.8387,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8486,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-26T11:37:17Z",
+      "latest_at": "2026-11-26T11:37:17Z",
+      "primary_item": {
+        "id": "9d5076e88f56f7181159d0147f16fb146f439e61",
+        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "title_zh": null,
+        "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "title_original": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
     {
       "story_id": "story_899fac7e23dc",
       "title": "基于 Nemotron 3.5 Parse：开放数据、微调与更快的推理 / Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -18,19 +105,14 @@
           "title_en": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
           "title_original": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
           "summary": null,
-          "recommend_reason_zh": "NVIDIA 详解 Nemotron 3.5 Parse 的开放数据与训练：9.98M 图表、1M 表格、7.9M 多语言 OCR 合成数据，配合 SFT 后 RLVR/GRPO 微调及 DFlash2 推理加速，并说明模型如何从坐标轴和柱高推断未标注数值、处理表格行列关系。",
+          "recommend_reason_zh": null,
           "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-11-26T05:05:36Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "NVIDIA's Nemotron 3.5 Parse release adds 9.98M synthetic charts, 1M tables and 7.9M multilingual OCR samples, with an SFT-then-RLVR/GRPO recipe and DFlash2 speculator, explaining how the model infers unlabeled values from axes and bar heights and handles table relations."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -45,32 +127,27 @@
           "title_en": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
           "title_original": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
           "summary": null,
-          "recommend_reason_zh": "NVIDIA 详解 Nemotron 3.5 Parse 的开放数据与训练：9.98M 图表、1M 表格、7.9M 多语言 OCR 合成数据，配合 SFT 后 RLVR/GRPO 微调及 DFlash2 推理加速，并说明模型如何从坐标轴和柱高推断未标注数值、处理表格行列关系。",
+          "recommend_reason_zh": null,
           "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-11-26T05:05:36Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "NVIDIA's Nemotron 3.5 Parse release adds 9.98M synthetic charts, 1M tables and 7.9M multilingual OCR samples, with an SFT-then-RLVR/GRPO recipe and DFlash2 speculator, explaining how the model infers unlabeled values from axes and bar heights and handles table relations."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8486,
-      "importance": 0.8486,
-      "importance_score": 0.8486,
+      "score": 0.819,
+      "importance": 0.819,
+      "importance_score": 0.819,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9367,
+        "recency": 0.7722,
         "story_heat": 0.0
       },
       "category": "official",
@@ -88,261 +165,41 @@
         "title_en": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
         "title_original": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
         "summary": null,
-        "recommend_reason_zh": "NVIDIA 详解 Nemotron 3.5 Parse 的开放数据与训练：9.98M 图表、1M 表格、7.9M 多语言 OCR 合成数据，配合 SFT 后 RLVR/GRPO 微调及 DFlash2 推理加速，并说明模型如何从坐标轴和柱高推断未标注数值、处理表格行列关系。",
+        "recommend_reason_zh": null,
         "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
         "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "NVIDIA's Nemotron 3.5 Parse release adds 9.98M synthetic charts, 1M tables and 7.9M multilingual OCR samples, with an SFT-then-RLVR/GRPO recipe and DFlash2 speculator, explaining how the model infers unlabeled values from axes and bar heights and handles table relations."
-        }
+        "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
-      "persona_score": 82,
-      "persona_review": "开放数据和微调配方都放出来了，做文档解析的可以直接 clone 试跑。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
-      "story_id": "story_5d02dfd2e5bb",
-      "title": "Copilot 代码审查的计费将默认由组织承担 / Copilot code review billing will default to the organization",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "primary_url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d2492ca5c002ce7a73b53e9ec8cae3794eb7f07c",
-          "title": "Copilot 代码审查的计费将默认由组织承担 / Copilot code review billing will default to the organization",
-          "title_zh": "Copilot 代码审查的计费将默认由组织承担",
-          "title_en": "Copilot code review billing will default to the organization",
-          "title_original": "Copilot code review billing will default to the organization",
-          "summary": null,
-          "recommend_reason_zh": "Copilot code review计费若未选择，2026年12月30日起将有许可证成员的评审费默认计入拥有仓库的组织；想保持不变需提前选Member。",
-          "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-25T22:18:03Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Copilot code review charges for licensed members will default to the organization starting December 30, 2026, affecting Copilot Business and Copilot Enterprise organizations and enterprises, which must select Member before then to keep billing unchanged."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "d2492ca5c002ce7a73b53e9ec8cae3794eb7f07c",
-          "title": "Copilot 代码审查的计费将默认由组织承担 / Copilot code review billing will default to the organization",
-          "title_zh": "Copilot 代码审查的计费将默认由组织承担",
-          "title_en": "Copilot code review billing will default to the organization",
-          "title_original": "Copilot code review billing will default to the organization",
-          "summary": null,
-          "recommend_reason_zh": "Copilot code review计费若未选择，2026年12月30日起将有许可证成员的评审费默认计入拥有仓库的组织；想保持不变需提前选Member。",
-          "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-25T22:18:03Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Copilot code review charges for licensed members will default to the organization starting December 30, 2026, affecting Copilot Business and Copilot Enterprise organizations and enterprises, which must select Member before then to keep billing unchanged."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.8249,
-      "importance_score": 0.8249,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8492,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-25T22:18:03Z",
-      "latest_at": "2026-11-25T22:18:03Z",
-      "primary_item": {
-        "id": "d2492ca5c002ce7a73b53e9ec8cae3794eb7f07c",
-        "title": "Copilot 代码审查的计费将默认由组织承担 / Copilot code review billing will default to the organization",
-        "title_zh": "Copilot 代码审查的计费将默认由组织承担",
-        "title_en": "Copilot code review billing will default to the organization",
-        "title_original": "Copilot code review billing will default to the organization",
-        "summary": null,
-        "recommend_reason_zh": "Copilot code review计费若未选择，2026年12月30日起将有许可证成员的评审费默认计入拥有仓库的组织；想保持不变需提前选Member。",
-        "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "Copilot code review charges for licensed members will default to the organization starting December 30, 2026, affecting Copilot Business and Copilot Enterprise organizations and enterprises, which must select Member before then to keep billing unchanged."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 72,
-      "persona_review": "组织统一买单，个人不用掏钱但账单会集中到管理员头上，先盯紧用量和预算。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_99c27e1d7e6a",
-      "title": "如何在应用现代化中选好下一个稳妥的步骤 / How to choose the next safe step in application modernization",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "primary_url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "648261ca54736e69a5cbb5367a1700ad7f6cdd49",
-          "title": "如何在应用现代化中选好下一个稳妥的步骤 / How to choose the next safe step in application modernization",
-          "title_zh": "如何在应用现代化中选好下一个稳妥的步骤",
-          "title_en": "How to choose the next safe step in application modernization",
-          "title_original": "How to choose the next safe step in application modernization",
-          "summary": null,
-          "recommend_reason_zh": "作者在四个公开应用（从Node.js小游戏到大型Java ERP应用）上演示evidence-first方法，教你先建证据清单评估legacy application，再按组件选bounded modernization step，并复用为GitHub Copilot agent skill。",
-          "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-25T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Four public applications, from a Node.js mini-game to a large Java ERP app, demonstrate an evidence-first approach: build an evidence inventory, pick a bounded modernization step per component, and reuse the method as a GitHub Copilot agent skill."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "648261ca54736e69a5cbb5367a1700ad7f6cdd49",
-          "title": "如何在应用现代化中选好下一个稳妥的步骤 / How to choose the next safe step in application modernization",
-          "title_zh": "如何在应用现代化中选好下一个稳妥的步骤",
-          "title_en": "How to choose the next safe step in application modernization",
-          "title_original": "How to choose the next safe step in application modernization",
-          "summary": null,
-          "recommend_reason_zh": "作者在四个公开应用（从Node.js小游戏到大型Java ERP应用）上演示evidence-first方法，教你先建证据清单评估legacy application，再按组件选bounded modernization step，并复用为GitHub Copilot agent skill。",
-          "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-25T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Four public applications, from a Node.js mini-game to a large Java ERP app, demonstrate an evidence-first approach: build an evidence inventory, pick a bounded modernization step per component, and reuse the method as a GitHub Copilot agent skill."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8016,
-      "importance": 0.8016,
-      "importance_score": 0.8016,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7642,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-25T15:00:00Z",
-      "latest_at": "2026-11-25T15:00:00Z",
-      "primary_item": {
-        "id": "648261ca54736e69a5cbb5367a1700ad7f6cdd49",
-        "title": "如何在应用现代化中选好下一个稳妥的步骤 / How to choose the next safe step in application modernization",
-        "title_zh": "如何在应用现代化中选好下一个稳妥的步骤",
-        "title_en": "How to choose the next safe step in application modernization",
-        "title_original": "How to choose the next safe step in application modernization",
-        "summary": null,
-        "recommend_reason_zh": "作者在四个公开应用（从Node.js小游戏到大型Java ERP应用）上演示evidence-first方法，教你先建证据清单评估legacy application，再按组件选bounded modernization step，并复用为GitHub Copilot agent skill。",
-        "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "Four public applications, from a Node.js mini-game to a large Java ERP app, demonstrate an evidence-first approach: build an evidence inventory, pick a bounded modernization step per component, and reuse the method as a GitHub Copilot agent skill."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 40,
-      "persona_review": "方法论软文，没新工具没接口，扫一眼标题就够。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_9ef31414a556",
-      "title": "科学家为AI Agent划定界限 / Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "primary_url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "story_id": "story_22833905baff",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "primary_url": "https://huggingface.co/blog/training-swarms",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4a9ae8927a6393d8ed4bf4b554478250e3dc3785",
-          "title": "科学家为AI Agent划定界限 / Where scientists draw the line on AI agents",
-          "title_zh": "科学家为AI Agent划定界限",
-          "title_en": "Where scientists draw the line on AI agents",
-          "title_original": "Where scientists draw the line on AI agents",
+          "id": "fdca9fe1ee8b7ae7060ed1afe965079fdd90b9ad",
+          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+          "title_zh": null,
+          "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+          "title_original": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
           "summary": null,
-          "recommend_reason_zh": "Ai2 采访17位科学家，归纳出 validation、privacy 等五个科研信任维度，讨论 AI agents 接手文献综述和数据分析时，科学家需核查证据、理解方法并保护隐私。",
-          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/training-swarms",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-25T18:52:55Z",
+          "published_at": "2026-11-26T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Ai2 interviewed 17 scientists to define five trust dimensions, including validation and privacy, for AI agents handling literature reviews and data analysis, stressing that researchers must still check for overlooked conflicting evidence, understand which methods and files an agent used, and protect privacy."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -351,38 +208,33 @@
       ],
       "items": [
         {
-          "id": "4a9ae8927a6393d8ed4bf4b554478250e3dc3785",
-          "title": "科学家为AI Agent划定界限 / Where scientists draw the line on AI agents",
-          "title_zh": "科学家为AI Agent划定界限",
-          "title_en": "Where scientists draw the line on AI agents",
-          "title_original": "Where scientists draw the line on AI agents",
+          "id": "fdca9fe1ee8b7ae7060ed1afe965079fdd90b9ad",
+          "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+          "title_zh": null,
+          "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+          "title_original": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
           "summary": null,
-          "recommend_reason_zh": "Ai2 采访17位科学家，归纳出 validation、privacy 等五个科研信任维度，讨论 AI agents 接手文献综述和数据分析时，科学家需核查证据、理解方法并保护隐私。",
-          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/training-swarms",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-11-25T18:52:55Z",
+          "published_at": "2026-11-26T00:00:00Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Ai2 interviewed 17 scientists to define five trust dimensions, including validation and privacy, for AI agents handling literature reviews and data analysis, stressing that researchers must still check for overlooked conflicting evidence, understand which methods and files an agent used, and protect privacy."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8255,
-      "importance": 0.8255,
-      "importance_score": 0.8255,
+      "score": 0.8151,
+      "importance": 0.8151,
+      "importance_score": 0.8151,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8083,
+        "ai_relevance": 0.98,
+        "recency": 0.7175,
         "story_heat": 0.0
       },
       "category": "official",
@@ -391,32 +243,111 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-11-25T18:52:55Z",
-      "latest_at": "2026-11-25T18:52:55Z",
+      "earliest_at": "2026-11-26T00:00:00Z",
+      "latest_at": "2026-11-26T00:00:00Z",
       "primary_item": {
-        "id": "4a9ae8927a6393d8ed4bf4b554478250e3dc3785",
-        "title": "科学家为AI Agent划定界限 / Where scientists draw the line on AI agents",
-        "title_zh": "科学家为AI Agent划定界限",
-        "title_en": "Where scientists draw the line on AI agents",
-        "title_original": "Where scientists draw the line on AI agents",
+        "id": "fdca9fe1ee8b7ae7060ed1afe965079fdd90b9ad",
+        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "title_zh": null,
+        "title_en": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+        "title_original": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
         "summary": null,
-        "recommend_reason_zh": "Ai2 采访17位科学家，归纳出 validation、privacy 等五个科研信任维度，讨论 AI agents 接手文献综述和数据分析时，科学家需核查证据、理解方法并保护隐私。",
-        "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/training-swarms",
         "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "Ai2 interviewed 17 scientists to define five trust dimensions, including validation and privacy, for AI agents handling literature reviews and data analysis, stressing that researchers must still check for overlooked conflicting evidence, understand which methods and files an agent used, and protect privacy."
-        }
+        "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
-      "persona_score": 42,
-      "persona_review": "科学家划红线属于讨论稿，不发布工具也不改接口，做Agent时当检查清单扫一眼就行。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
+    {
+      "story_id": "story_fe2660f2bc12",
+      "title": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+      "url": "https://www.aibase.com/news/32556",
+      "primary_url": "https://www.aibase.com/news/32556",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8fff2caf8773da60e89b9cbde51dac67f3a4ec47",
+          "title": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+          "title_zh": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+          "title_en": null,
+          "title_original": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32556",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-26T17:59:32.452664Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8fff2caf8773da60e89b9cbde51dac67f3a4ec47",
+          "title": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+          "title_zh": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+          "title_en": null,
+          "title_original": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32556",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-26T17:59:32.452664Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7551,
+      "importance": 0.7551,
+      "importance_score": 0.7551,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9303,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-26T17:59:32.452664Z",
+      "latest_at": "2026-11-26T17:59:32.452664Z",
+      "primary_item": {
+        "id": "8fff2caf8773da60e89b9cbde51dac67f3a4ec47",
+        "title": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+        "title_zh": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+        "title_en": null,
+        "title_original": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32556",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -433,20 +364,15 @@
           "title_zh": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
           "title_en": null,
           "title_original": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
-          "summary": "Executives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExecutives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExecutives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExplore AI Fronti",
-          "recommend_reason_zh": "Anthropic CEO Dario Amodei 11月25日在 X 驳斥让渡自由意志指责，称治理权交给 AI 是坏主意，真正红线是 recursive self-improvement，并批同行喊口号却照发高自主模型。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32549",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Anthropic CEO rejects \"ceding free will\" criticism: handing governance to AI is a bad idea, and peers are all just paying lip service",
-            "summary": null,
-            "reason": "Anthropic CEO Dario Amodei argued on November 25 that handing governance to AI is a bad idea, naming recursive self-improvement as the real red line while accusing peers of chanting slogans yet still shipping highly autonomous models."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -460,39 +386,33 @@
           "title_zh": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
           "title_en": null,
           "title_original": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
-          "summary": "Executives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExecutives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExecutives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExplore AI Fronti",
-          "recommend_reason_zh": "Anthropic CEO Dario Amodei 11月25日在 X 驳斥让渡自由意志指责，称治理权交给 AI 是坏主意，真正红线是 recursive self-improvement，并批同行喊口号却照发高自主模型。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32549",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Anthropic CEO rejects \"ceding free will\" criticism: handing governance to AI is a bad idea, and peers are all just paying lip service",
-            "summary": null,
-            "reason": "Anthropic CEO Dario Amodei argued on November 25 that handing governance to AI is a bad idea, naming recursive self-improvement as the real red line while accusing peers of chanting slogans yet still shipping highly autonomous models."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-26T09:37:20.482643Z",
       "latest_at": "2026-11-26T09:37:20.482643Z",
@@ -502,128 +422,17 @@
         "title_zh": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
         "title_en": null,
         "title_original": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
-        "summary": "Executives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExecutives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExecutives have recently been collectively shouting that “humans must retain control,” but Anthropic CEO Dario Amodei pulled the rug out from under them: on Nov\nExplore AI Fronti",
-        "recommend_reason_zh": "Anthropic CEO Dario Amodei 11月25日在 X 驳斥让渡自由意志指责，称治理权交给 AI 是坏主意，真正红线是 recursive self-improvement，并批同行喊口号却照发高自主模型。",
+        "summary": null,
+        "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/32549",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "Anthropic CEO rejects \"ceding free will\" criticism: handing governance to AI is a bad idea, and peers are all just paying lip service",
-          "summary": null,
-          "reason": "Anthropic CEO Dario Amodei argued on November 25 that handing governance to AI is a bad idea, naming recursive self-improvement as the real red line while accusing peers of chanting slogans yet still shipping highly autonomous models."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 22,
-      "persona_review": "高管互怼口水战，不产出接口也不降价，扫一眼标题就够。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_34d415b543f1",
-      "title": "一个带 CUGA 的 Indic 语音 Agent / An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "primary_url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d44168757bf6ce7aa674dce2085e4aab981cacfb",
-          "title": "一个带 CUGA 的 Indic 语音 Agent / An Indic Voice Agent with CUGA",
-          "title_zh": "一个带 CUGA 的 Indic 语音 Agent",
-          "title_en": "An Indic Voice Agent with CUGA",
-          "title_original": "An Indic Voice Agent with CUGA",
-          "summary": null,
-          "recommend_reason_zh": "IBM Research 用 CUGA 做 Indic 语音代理，让农民用 Hindi、Tamil 等母语问如何辨别种子好坏；文中指出默认英文 embedding 会取错段落，改用 intfloat/multilingual-e5-large 后一份英文文档可服务多语言。",
-          "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-25T10:22:09Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "IBM Research built a CUGA-based Indic voice agent that lets farmers ask in Hindi, Tamil and other languages how to tell good seeds from bad, and switching from default English embeddings to intfloat/multilingual-e5-large lets one English document serve multiple languages."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "d44168757bf6ce7aa674dce2085e4aab981cacfb",
-          "title": "一个带 CUGA 的 Indic 语音 Agent / An Indic Voice Agent with CUGA",
-          "title_zh": "一个带 CUGA 的 Indic 语音 Agent",
-          "title_en": "An Indic Voice Agent with CUGA",
-          "title_original": "An Indic Voice Agent with CUGA",
-          "summary": null,
-          "recommend_reason_zh": "IBM Research 用 CUGA 做 Indic 语音代理，让农民用 Hindi、Tamil 等母语问如何辨别种子好坏；文中指出默认英文 embedding 会取错段落，改用 intfloat/multilingual-e5-large 后一份英文文档可服务多语言。",
-          "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-11-25T10:22:09Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "IBM Research built a CUGA-based Indic voice agent that lets farmers ask in Hindi, Tamil and other languages how to tell good seeds from bad, and switching from default English embeddings to intfloat/multilingual-e5-large lets one English document serve multiple languages."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8087,
-      "importance": 0.8087,
-      "importance_score": 0.8087,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7148,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-25T10:22:09Z",
-      "latest_at": "2026-11-25T10:22:09Z",
-      "primary_item": {
-        "id": "d44168757bf6ce7aa674dce2085e4aab981cacfb",
-        "title": "一个带 CUGA 的 Indic 语音 Agent / An Indic Voice Agent with CUGA",
-        "title_zh": "一个带 CUGA 的 Indic 语音 Agent",
-        "title_en": "An Indic Voice Agent with CUGA",
-        "title_original": "An Indic Voice Agent with CUGA",
-        "summary": null,
-        "recommend_reason_zh": "IBM Research 用 CUGA 做 Indic 语音代理，让农民用 Hindi、Tamil 等母语问如何辨别种子好坏；文中指出默认英文 embedding 会取错段落，改用 intfloat/multilingual-e5-large 后一份英文文档可服务多语言。",
-        "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "IBM Research built a CUGA-based Indic voice agent that lets farmers ask in Hindi, Tamil and other languages how to tell good seeds from bad, and switching from default English embeddings to intfloat/multilingual-e5-large lets one English document serve multiple languages."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 60,
-      "persona_review": "做多语种语音 Agent 可抄它的拼装思路，其余人扫一眼即可。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -640,20 +449,15 @@
           "title_zh": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
           "title_en": null,
           "title_original": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
-          "summary": "As AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nAs AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nAs AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nExplore AI Fronti",
-          "recommend_reason_zh": "MiniMax旗下Talkie被Apple从App Store下架，官方理由直指应用内色情内容；报道由此剖析AI陪伴产品在自由互动与内容合规间的结构性风险。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32554",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "MiniMax's Talkie Pulled Over Explicit Content as AI Companion Sector Faces Its Toughest Regulatory Test",
-            "summary": null,
-            "reason": "MiniMax's Talkie has been pulled from Apple's App Store over explicit sexual content, and the report examines the structural tension AI companion apps face between open-ended interaction and content compliance."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -667,39 +471,33 @@
           "title_zh": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
           "title_en": null,
           "title_original": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
-          "summary": "As AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nAs AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nAs AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nExplore AI Fronti",
-          "recommend_reason_zh": "MiniMax旗下Talkie被Apple从App Store下架，官方理由直指应用内色情内容；报道由此剖析AI陪伴产品在自由互动与内容合规间的结构性风险。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32554",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "MiniMax's Talkie Pulled Over Explicit Content as AI Companion Sector Faces Its Toughest Regulatory Test",
-            "summary": null,
-            "reason": "MiniMax's Talkie has been pulled from Apple's App Store over explicit sexual content, and the report examines the structural tension AI companion apps face between open-ended interaction and content compliance."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-26T09:37:20.482643Z",
       "latest_at": "2026-11-26T09:37:20.482643Z",
@@ -709,24 +507,17 @@
         "title_zh": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
         "title_en": null,
         "title_original": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
-        "summary": "As AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nAs AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nAs AI virtual companionship and role-playing apps capture users' time at an astonishing pace, an unavoidable pain point has surfaced: How exactly should the bal\nExplore AI Fronti",
-        "recommend_reason_zh": "MiniMax旗下Talkie被Apple从App Store下架，官方理由直指应用内色情内容；报道由此剖析AI陪伴产品在自由互动与内容合规间的结构性风险。",
+        "summary": null,
+        "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/32554",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "MiniMax's Talkie Pulled Over Explicit Content as AI Companion Sector Faces Its Toughest Regulatory Test",
-          "summary": null,
-          "reason": "MiniMax's Talkie has been pulled from Apple's App Store over explicit sexual content, and the report examines the structural tension AI companion apps face between open-ended interaction and content compliance."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 62,
-      "persona_review": "做 AI 陪伴和角色扮演的得先补内容审核，合规不过关产品直接归零。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -743,20 +534,15 @@
           "title_zh": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
           "title_en": null,
           "title_original": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
-          "summary": "Musk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nMusk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nMusk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nExplore AI Fronti",
-          "recommend_reason_zh": "SemiAnalysis 11月25日报告指出，SpaceX将小集群Blackwell GPU现货租金从每GPU小时约$15降至$10–$12，降幅20%–35%，反映算力不再稀缺，同时大客户Anthropic的5万卡合同续约仍存变数。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32553",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "SpaceX cuts compute rental prices by 20–30%: renewal of big customer Anthropic's 50,000-GPU contract hangs in the balance",
-            "summary": null,
-            "reason": "SemiAnalysis’s November 25 report says SpaceX cut spot rents for small Blackwell GPU clusters from about $15 to $10–$12 per GPU-hour, a 20%–35% drop signaling easing compute scarcity, while Anthropic’s 50,000-GPU contract renewal remains uncertain."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -770,39 +556,33 @@
           "title_zh": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
           "title_en": null,
           "title_original": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
-          "summary": "Musk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nMusk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nMusk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nExplore AI Fronti",
-          "recommend_reason_zh": "SemiAnalysis 11月25日报告指出，SpaceX将小集群Blackwell GPU现货租金从每GPU小时约$15降至$10–$12，降幅20%–35%，反映算力不再稀缺，同时大客户Anthropic的5万卡合同续约仍存变数。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32553",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "SpaceX cuts compute rental prices by 20–30%: renewal of big customer Anthropic's 50,000-GPU contract hangs in the balance",
-            "summary": null,
-            "reason": "SemiAnalysis’s November 25 report says SpaceX cut spot rents for small Blackwell GPU clusters from about $15 to $10–$12 per GPU-hour, a 20%–35% drop signaling easing compute scarcity, while Anthropic’s 50,000-GPU contract renewal remains uncertain."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-26T09:37:20.482643Z",
       "latest_at": "2026-11-26T09:37:20.482643Z",
@@ -812,24 +592,135 @@
         "title_zh": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
         "title_en": null,
         "title_original": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
-        "summary": "Musk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nMusk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nMusk's compute business is starting to offer discounts. A report released by SemiAnalysis on November 25 says SpaceX is cutting AI compute rental prices: spot q\nExplore AI Fronti",
-        "recommend_reason_zh": "SemiAnalysis 11月25日报告指出，SpaceX将小集群Blackwell GPU现货租金从每GPU小时约$15降至$10–$12，降幅20%–35%，反映算力不再稀缺，同时大客户Anthropic的5万卡合同续约仍存变数。",
+        "summary": null,
+        "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/32553",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "SpaceX cuts compute rental prices by 20–30%: renewal of big customer Anthropic's 50,000-GPU contract hangs in the balance",
-          "summary": null,
-          "reason": "SemiAnalysis’s November 25 report says SpaceX cut spot rents for small Blackwell GPU clusters from about $15 to $10–$12 per GPU-hour, a 20%–35% drop signaling easing compute scarcity, while Anthropic’s 50,000-GPU contract renewal remains uncertain."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 42,
-      "persona_review": "单一信源的降价传闻，又不是公开可下单的产品，别当采购依据。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
+    {
+      "story_id": "story_538b401561d4",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+      "primary_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "47df4e28b3a396b0f08e195d3573bb7d311fa834",
+          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_zh": null,
+          "title_en": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_original": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-26T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "97155542fae04cbfaea853a67fb42cdc51d11ad9",
+          "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_zh": null,
+          "title_en": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_original": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-11-26T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "47df4e28b3a396b0f08e195d3573bb7d311fa834",
+          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_zh": null,
+          "title_en": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_original": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-26T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "97155542fae04cbfaea853a67fb42cdc51d11ad9",
+          "title": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_zh": null,
+          "title_en": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "title_original": "As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-11-26T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6315,
+      "importance": 0.6315,
+      "importance_score": 0.6315,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5472,
+        "source_tier": 0.58,
+        "ai_relevance": 0.76,
+        "recency": 0.904,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-26T16:00:00Z",
+      "latest_at": "2026-11-26T16:00:00Z",
+      "primary_item": {
+        "id": "47df4e28b3a396b0f08e195d3573bb7d311fa834",
+        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+        "title_zh": null,
+        "title_en": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+        "title_original": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -846,20 +737,15 @@
           "title_zh": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
           "title_en": null,
           "title_original": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
-          "summary": "In our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nIn our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nIn our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nExplore AI Fronti",
-          "recommend_reason_zh": "上海AI Laboratory开源全双工多模态模型Sage-Interaction，支持语音交互中随时打断插话并平滑切换话题，以1.29秒响应延迟在开源与闭源模型中居首，推动AI从“一问一答”转向自然高频协作。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32551",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Shanghai AI Lab open-sources Sage-Interaction, reshaping the full-duplex interaction paradigm with ultra-low 1.29-second latency",
-            "summary": null,
-            "reason": "Shanghai AI Lab has open-sourced Sage-Interaction, a full-duplex multimodal model that lets users interrupt and switch topics mid-conversation in voice interaction, achieving a 1.29-second response latency that leads open- and closed-source models."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -873,39 +759,33 @@
           "title_zh": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
           "title_en": null,
           "title_original": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
-          "summary": "In our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nIn our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nIn our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nExplore AI Fronti",
-          "recommend_reason_zh": "上海AI Laboratory开源全双工多模态模型Sage-Interaction，支持语音交互中随时打断插话并平滑切换话题，以1.29秒响应延迟在开源与闭源模型中居首，推动AI从“一问一答”转向自然高频协作。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32551",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Shanghai AI Lab open-sources Sage-Interaction, reshaping the full-duplex interaction paradigm with ultra-low 1.29-second latency",
-            "summary": null,
-            "reason": "Shanghai AI Lab has open-sourced Sage-Interaction, a full-duplex multimodal model that lets users interrupt and switch topics mid-conversation in voice interaction, achieving a 1.29-second response latency that leads open- and closed-source models."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-26T09:37:20.482643Z",
       "latest_at": "2026-11-26T09:37:20.482643Z",
@@ -915,24 +795,135 @@
         "title_zh": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
         "title_en": null,
         "title_original": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
-        "summary": "In our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nIn our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nIn our daily interactions with AI, we often fall into a subtle sense of frustration: we have to stiffly wait for the model to finish delivering a long monologue\nExplore AI Fronti",
-        "recommend_reason_zh": "上海AI Laboratory开源全双工多模态模型Sage-Interaction，支持语音交互中随时打断插话并平滑切换话题，以1.29秒响应延迟在开源与闭源模型中居首，推动AI从“一问一答”转向自然高频协作。",
+        "summary": null,
+        "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/32551",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "Shanghai AI Lab open-sources Sage-Interaction, reshaping the full-duplex interaction paradigm with ultra-low 1.29-second latency",
-          "summary": null,
-          "reason": "Shanghai AI Lab has open-sourced Sage-Interaction, a full-duplex multimodal model that lets users interrupt and switch topics mid-conversation in voice interaction, achieving a 1.29-second response latency that leads open- and closed-source models."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 80,
-      "persona_review": "做语音Agent的可以直接clone试，1.29秒延迟省了自研，先看许可和显存要求。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
+    {
+      "story_id": "story_ddd38ada83be",
+      "title": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份 / Transept AI — Translate your book in your own voice and prove authorship",
+      "url": "https://www.producthunt.com/products/transept-ai",
+      "primary_url": "https://www.producthunt.com/products/transept-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "a694428d1f47f3a936ac0e4824d55a985524c407",
+          "title": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份 / Transept AI — Translate your book in your own voice and prove authorship",
+          "title_zh": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份",
+          "title_en": "Transept AI — Translate your book in your own voice and prove authorship",
+          "title_original": "Transept AI — Translate your book in your own voice and prove authorship",
+          "summary": "Translate your book in your own voice and prove authorship",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/transept-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-25T16:34:15Z",
+          "updated_at": "2026-11-26T22:20:37Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "452c17a1ccc1b162b9be5f3a98412ae4225d196e",
+          "title": "Transept AI",
+          "title_zh": null,
+          "title_en": "Transept AI",
+          "title_original": "Transept AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/transept-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T22:52:59.992000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "a694428d1f47f3a936ac0e4824d55a985524c407",
+          "title": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份 / Transept AI — Translate your book in your own voice and prove authorship",
+          "title_zh": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份",
+          "title_en": "Transept AI — Translate your book in your own voice and prove authorship",
+          "title_original": "Transept AI — Translate your book in your own voice and prove authorship",
+          "summary": "Translate your book in your own voice and prove authorship",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/transept-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-25T16:34:15Z",
+          "updated_at": "2026-11-26T22:20:37Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "452c17a1ccc1b162b9be5f3a98412ae4225d196e",
+          "title": "Transept AI",
+          "title_zh": null,
+          "title_en": "Transept AI",
+          "title_original": "Transept AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/transept-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T22:52:59.992000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5925,
+      "importance": 0.5925,
+      "importance_score": 0.5925,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9907,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-26T22:20:37Z",
+      "latest_at": "2026-11-26T22:52:59.992000Z",
+      "primary_item": {
+        "id": "a694428d1f47f3a936ac0e4824d55a985524c407",
+        "title": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份 / Transept AI — Translate your book in your own voice and prove authorship",
+        "title_zh": "Transept AI — 用你自己的声音翻译你的书，并证明你的作者身份",
+        "title_en": "Transept AI — Translate your book in your own voice and prove authorship",
+        "title_original": "Transept AI — Translate your book in your own voice and prove authorship",
+        "summary": "Translate your book in your own voice and prove authorship",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/transept-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -949,20 +940,15 @@
           "title_zh": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
           "title_en": null,
           "title_original": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
-          "summary": "Large models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nLarge models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nLarge models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nExplore AI Frontiers",
-          "recommend_reason_zh": "腾讯混元开源草稿模型 DFly2，不替换 Hy4 flash 且保持权重和输出不变，在19个公开benchmark上平均加速比分别比 DFlash、DSpark 高约12%和30%，单项最高提速4.2倍。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32555",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Tencent Hunyuan open-sources draft model DFly2, designed to speed up Hy4 flash and deliver 4.2x faster output without switching models",
-            "summary": null,
-            "reason": "Tencent Hunyuan open-sourced DFly2, a draft model that speeds Hy4 flash up to 4.2× without changing its weights or outputs, averaging about 12% and 30% higher speedup than DFlash and DSpark across 19 public benchmarks."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -976,39 +962,33 @@
           "title_zh": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
           "title_en": null,
           "title_original": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
-          "summary": "Large models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nLarge models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nLarge models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nExplore AI Frontiers",
-          "recommend_reason_zh": "腾讯混元开源草稿模型 DFly2，不替换 Hy4 flash 且保持权重和输出不变，在19个公开benchmark上平均加速比分别比 DFlash、DSpark 高约12%和30%，单项最高提速4.2倍。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32555",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Tencent Hunyuan open-sources draft model DFly2, designed to speed up Hy4 flash and deliver 4.2x faster output without switching models",
-            "summary": null,
-            "reason": "Tencent Hunyuan open-sourced DFly2, a draft model that speeds Hy4 flash up to 4.2× without changing its weights or outputs, averaging about 12% and 30% higher speedup than DFlash and DSpark across 19 public benchmarks."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-26T09:37:20.482643Z",
       "latest_at": "2026-11-26T09:37:20.482643Z",
@@ -1018,24 +998,437 @@
         "title_zh": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
         "title_en": null,
         "title_original": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
-        "summary": "Large models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nLarge models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nLarge models speak slowly, mostly because they get stuck in the token-by-token generation stage; Tencent Hunyuan's solution is to leave the model untouched and\nExplore AI Frontiers",
-        "recommend_reason_zh": "腾讯混元开源草稿模型 DFly2，不替换 Hy4 flash 且保持权重和输出不变，在19个公开benchmark上平均加速比分别比 DFlash、DSpark 高约12%和30%，单项最高提速4.2倍。",
+        "summary": null,
+        "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/32555",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "Tencent Hunyuan open-sources draft model DFly2, designed to speed up Hy4 flash and deliver 4.2x faster output without switching models",
-          "summary": null,
-          "reason": "Tencent Hunyuan open-sourced DFly2, a draft model that speeds Hy4 flash up to 4.2× without changing its weights or outputs, averaging about 12% and 30% higher speedup than DFlash and DSpark across 19 public benchmarks."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 74,
-      "persona_review": "只对部署混元 Hy4 flash 的人立刻有用，其他人抄个投机采样思路即可。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
+    {
+      "story_id": "story_81480c791b15",
+      "title": "OpenAI 可能已进入成本控制模式",
+      "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+      "primary_url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+      "source": "micjm.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "0f015da0e610d45312dc3979c7b685f605731b1f",
+          "title": "OpenAI 可能已进入成本控制模式",
+          "title_zh": "OpenAI 可能已进入成本控制模式",
+          "title_en": null,
+          "title_original": "OpenAI 可能已进入成本控制模式",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+          "source": "micjm.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T21:19:40.867000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d0269c8b181bcfe8aa20a949f645396d641c4ce0",
+          "title": "OpenAI 可能已进入成本控制模式 / OpenAI may be in cost control mode",
+          "title_zh": "OpenAI 可能已进入成本控制模式",
+          "title_en": "OpenAI may be in cost control mode",
+          "title_original": "OpenAI may be in cost control mode",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T07:33:12Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ce747620b3533da66fbd6209a4708a8d737b2415",
+          "title": "OpenAI may be in cost control mode",
+          "title_zh": null,
+          "title_en": "OpenAI may be in cost control mode",
+          "title_original": "OpenAI may be in cost control mode",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50652527",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T07:33:12Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "micjm.com"
+      ],
+      "items": [
+        {
+          "id": "0f015da0e610d45312dc3979c7b685f605731b1f",
+          "title": "OpenAI 可能已进入成本控制模式",
+          "title_zh": "OpenAI 可能已进入成本控制模式",
+          "title_en": null,
+          "title_original": "OpenAI 可能已进入成本控制模式",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+          "source": "micjm.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T21:19:40.867000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d0269c8b181bcfe8aa20a949f645396d641c4ce0",
+          "title": "OpenAI 可能已进入成本控制模式 / OpenAI may be in cost control mode",
+          "title_zh": "OpenAI 可能已进入成本控制模式",
+          "title_en": "OpenAI may be in cost control mode",
+          "title_original": "OpenAI may be in cost control mode",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T07:33:12Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ce747620b3533da66fbd6209a4708a8d737b2415",
+          "title": "OpenAI may be in cost control mode",
+          "title_zh": null,
+          "title_en": "OpenAI may be in cost control mode",
+          "title_original": "OpenAI may be in cost control mode",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50652527",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T07:33:12Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5665,
+      "importance": 0.5665,
+      "importance_score": 0.5665,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9763,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-26T07:33:12Z",
+      "latest_at": "2026-11-26T21:19:40.867000Z",
+      "primary_item": {
+        "id": "0f015da0e610d45312dc3979c7b685f605731b1f",
+        "title": "OpenAI 可能已进入成本控制模式",
+        "title_zh": "OpenAI 可能已进入成本控制模式",
+        "title_en": null,
+        "title_original": "OpenAI 可能已进入成本控制模式",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://micjm.com/blog/openai-is-in-cost-control-mode",
+        "source": "micjm.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
+    {
+      "story_id": "story_7fa31242942c",
+      "title": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动 / QA.tech MCP — Verify every change from your IDE with QA agents",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "primary_url": "https://www.producthunt.com/products/qa-tech",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "6d0ea0180b4d99b05b16c35d1233e0f171e6479d",
+          "title": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动 / QA.tech MCP — Verify every change from your IDE with QA agents",
+          "title_zh": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动",
+          "title_en": "QA.tech MCP — Verify every change from your IDE with QA agents",
+          "title_original": "QA.tech MCP — Verify every change from your IDE with QA agents",
+          "summary": "Verify every change from your IDE with QA agents",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/qa-tech",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-24T14:28:22Z",
+          "updated_at": "2026-11-26T22:16:19Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "871c781bba54404ddad46abffc01b6373bddf060",
+          "title": "QA.tech MCP",
+          "title_zh": null,
+          "title_en": "QA.tech MCP",
+          "title_original": "QA.tech MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/qa-tech",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T22:52:59.992000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "6d0ea0180b4d99b05b16c35d1233e0f171e6479d",
+          "title": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动 / QA.tech MCP — Verify every change from your IDE with QA agents",
+          "title_zh": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动",
+          "title_en": "QA.tech MCP — Verify every change from your IDE with QA agents",
+          "title_original": "QA.tech MCP — Verify every change from your IDE with QA agents",
+          "summary": "Verify every change from your IDE with QA agents",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/qa-tech",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-24T14:28:22Z",
+          "updated_at": "2026-11-26T22:16:19Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "871c781bba54404ddad46abffc01b6373bddf060",
+          "title": "QA.tech MCP",
+          "title_zh": null,
+          "title_en": "QA.tech MCP",
+          "title_original": "QA.tech MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/qa-tech",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T22:52:59.992000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5923,
+      "importance": 0.5923,
+      "importance_score": 0.5923,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9897,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-26T22:16:19Z",
+      "latest_at": "2026-11-26T22:52:59.992000Z",
+      "primary_item": {
+        "id": "6d0ea0180b4d99b05b16c35d1233e0f171e6479d",
+        "title": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动 / QA.tech MCP — Verify every change from your IDE with QA agents",
+        "title_zh": "QA.tech MCP — 在 IDE 里用 QA Agent 验证每一次改动",
+        "title_en": "QA.tech MCP — Verify every change from your IDE with QA agents",
+        "title_original": "QA.tech MCP — Verify every change from your IDE with QA agents",
+        "summary": "Verify every change from your IDE with QA agents",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/qa-tech",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
+      }
+    },
+    {
+      "story_id": "story_dd12e46887a8",
+      "title": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+      "primary_url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+      "source": "techstackups.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "15e7223aca1b314fe3ea5b92e73d3b2af8679a38",
+          "title": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "title_zh": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "title_en": null,
+          "title_original": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+          "source": "techstackups.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T19:27:56.609000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f8e16a3272250d7401ae9e09cb6479b4a6014ee3",
+          "title": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件 / Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_zh": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "title_en": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_original": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T09:44:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7b2cd61ac4e0a79d3fc31a4b239810c46a63428a",
+          "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_zh": null,
+          "title_en": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_original": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50653477",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T09:44:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "techstackups.com"
+      ],
+      "items": [
+        {
+          "id": "15e7223aca1b314fe3ea5b92e73d3b2af8679a38",
+          "title": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "title_zh": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "title_en": null,
+          "title_original": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+          "source": "techstackups.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T19:27:56.609000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f8e16a3272250d7401ae9e09cb6479b4a6014ee3",
+          "title": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件 / Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_zh": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+          "title_en": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_original": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T09:44:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7b2cd61ac4e0a79d3fc31a4b239810c46a63428a",
+          "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_zh": null,
+          "title_en": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "title_original": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50653477",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T09:44:23Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5619,
+      "importance": 0.5619,
+      "importance_score": 0.5619,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9503,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-26T09:44:23Z",
+      "latest_at": "2026-11-26T19:27:56.609000Z",
+      "primary_item": {
+        "id": "15e7223aca1b314fe3ea5b92e73d3b2af8679a38",
+        "title": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+        "title_zh": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+        "title_en": null,
+        "title_original": "谷歌将要求人工智能代理使用其MCP服务器。其中Gmail代理无法发送电子邮件",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+        "source": "techstackups.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -1052,20 +1445,15 @@
           "title_zh": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
           "title_en": null,
           "title_original": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
-          "summary": "In the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nIn the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nIn the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nExplore AI Fronti",
-          "recommend_reason_zh": "蚂蚁百灵开源原生多模态大模型 Ling-3.2-air，总参数1240亿、每token仅激活55亿，支持文本图像视频混合输入，瞄准AI coding与agent在复杂代码库和多步工作流中逻辑崩坏、幻觉频发的问题。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32550",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Ant's Bailing open-sources Ling-3.2-air, using 5.5B activated parameters to break through the deployment bottleneck for complex workflows",
-            "summary": null,
-            "reason": "Ant Group's Ling-3.2-air is an open-source native multimodal model with 124 billion total parameters but only 55 billion activated per token, accepting mixed text, image and video input to tackle logic breakdown and hallucination in AI coding and multi-step agent workflows over complex codebases."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -1079,39 +1467,33 @@
           "title_zh": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
           "title_en": null,
           "title_original": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
-          "summary": "In the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nIn the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nIn the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nExplore AI Fronti",
-          "recommend_reason_zh": "蚂蚁百灵开源原生多模态大模型 Ling-3.2-air，总参数1240亿、每token仅激活55亿，支持文本图像视频混合输入，瞄准AI coding与agent在复杂代码库和多步工作流中逻辑崩坏、幻觉频发的问题。",
+          "summary": null,
+          "recommend_reason_zh": null,
           "url": "https://www.aibase.com/news/32550",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Ant's Bailing open-sources Ling-3.2-air, using 5.5B activated parameters to break through the deployment bottleneck for complex workflows",
-            "summary": null,
-            "reason": "Ant Group's Ling-3.2-air is an open-source native multimodal model with 124 billion total parameters but only 55 billion activated per token, accepting mixed text, image and video input to tackle logic breakdown and hallucination in AI coding and multi-step agent workflows over complex codebases."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-26T09:37:20.482643Z",
       "latest_at": "2026-11-26T09:37:20.482643Z",
@@ -1121,561 +1503,253 @@
         "title_zh": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
         "title_en": null,
         "title_original": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
-        "summary": "In the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nIn the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nIn the deep end of putting AI coding and agents into production, developers face a common awkward reality: models shine at simple code completion, but once they\nExplore AI Fronti",
-        "recommend_reason_zh": "蚂蚁百灵开源原生多模态大模型 Ling-3.2-air，总参数1240亿、每token仅激活55亿，支持文本图像视频混合输入，瞄准AI coding与agent在复杂代码库和多步工作流中逻辑崩坏、幻觉频发的问题。",
+        "summary": null,
+        "recommend_reason_zh": null,
         "url": "https://www.aibase.com/news/32550",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "Ant's Bailing open-sources Ling-3.2-air, using 5.5B activated parameters to break through the deployment bottleneck for complex workflows",
-          "summary": null,
-          "reason": "Ant Group's Ling-3.2-air is an open-source native multimodal model with 124 billion total parameters but only 55 billion activated per token, accepting mixed text, image and video input to tackle logic breakdown and hallucination in AI coding and multi-step agent workflows over complex codebases."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 78,
-      "persona_review": "权重能直接拉下来跑，55亿激活对本地部署友好；先用自家工作流实测再决定换不换。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
-      "story_id": "story_9aa3d4029e99",
-      "title": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑 / Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-      "primary_url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-      "source": "TechCrunch AI",
-      "source_name": "Curated Media",
+      "story_id": "story_62e626ed2c59",
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "primary_url": "https://janlukas.blog/posts/ai-self-hosting",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "919f9540e8afc175085ef51fed920d072ff1a375",
-          "title": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑 / Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "title_zh": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑",
-          "title_en": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "title_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "summary": null,
-          "recommend_reason_zh": "多州总检察长反对 Character.AI 拟议的破产出售，因为交易涉及逾2100万美国账户的敏感个人数据，其中210万账户注册者为未成年人。",
-          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-11-25T17:35:58Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "State attorneys general are challenging Character.AI’s proposed bankruptcy sale of users’ private chats because it would transfer sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors."
-          }
-        },
-        {
-          "id": "4a994ab8782652ca85abc9a1cc8ef4a8bee600ff",
-          "title": "多州总检察长反对 Character AI 拍卖用户私密聊天记录的计划 / State AGs fight Character AI’s plan to auction off users’ private chats",
-          "title_zh": "多州总检察长反对 Character AI 拍卖用户私密聊天记录的计划",
-          "title_en": "State AGs fight Character AI’s plan to auction off users’ private chats",
-          "title_original": "State AGs fight Character AI’s plan to auction off users’ private chats",
+          "id": "3ca853b3da294a1aaf58f8db76531f1cf7945bc2",
+          "title": "AI made self-hosting fun again",
+          "title_zh": null,
+          "title_en": "AI made self-hosting fun again",
+          "title_original": "AI made self-hosting fun again",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-25T17:35:58Z",
+          "url": "https://janlukas.blog/posts/ai-self-hosting",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T21:47:45Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
+        },
+        {
+          "id": "c4a0d37319135e2f0ac887daf4cb474b392221ba",
+          "title": "AI made self-hosting fun again",
+          "title_zh": null,
+          "title_en": "AI made self-hosting fun again",
+          "title_original": "AI made self-hosting fun again",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50660180",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T21:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "TechCrunch",
-        "TechCrunch AI"
+        "Hacker News · 24h最热",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "919f9540e8afc175085ef51fed920d072ff1a375",
-          "title": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑 / Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "title_zh": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑",
-          "title_en": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "title_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-          "summary": null,
-          "recommend_reason_zh": "多州总检察长反对 Character.AI 拟议的破产出售，因为交易涉及逾2100万美国账户的敏感个人数据，其中210万账户注册者为未成年人。",
-          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-11-25T17:35:58Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "State attorneys general are challenging Character.AI’s proposed bankruptcy sale of users’ private chats because it would transfer sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors."
-          }
-        },
-        {
-          "id": "4a994ab8782652ca85abc9a1cc8ef4a8bee600ff",
-          "title": "多州总检察长反对 Character AI 拍卖用户私密聊天记录的计划 / State AGs fight Character AI’s plan to auction off users’ private chats",
-          "title_zh": "多州总检察长反对 Character AI 拍卖用户私密聊天记录的计划",
-          "title_en": "State AGs fight Character AI’s plan to auction off users’ private chats",
-          "title_original": "State AGs fight Character AI’s plan to auction off users’ private chats",
+          "id": "3ca853b3da294a1aaf58f8db76531f1cf7945bc2",
+          "title": "AI made self-hosting fun again",
+          "title_zh": null,
+          "title_en": "AI made self-hosting fun again",
+          "title_original": "AI made self-hosting fun again",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-          "source": "TechCrunch",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-25T17:35:58Z",
+          "url": "https://janlukas.blog/posts/ai-self-hosting",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T21:47:45Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
+        },
+        {
+          "id": "c4a0d37319135e2f0ac887daf4cb474b392221ba",
+          "title": "AI made self-hosting fun again",
+          "title_zh": null,
+          "title_en": "AI made self-hosting fun again",
+          "title_original": "AI made self-hosting fun again",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50660180",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-26T21:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6116,
-      "importance": 0.6116,
-      "importance_score": 0.6116,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5472,
-        "source_tier": 0.58,
-        "ai_relevance": 0.76,
-        "recency": 0.7934,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-25T17:35:58Z",
-      "latest_at": "2026-11-25T17:35:58Z",
-      "primary_item": {
-        "id": "919f9540e8afc175085ef51fed920d072ff1a375",
-        "title": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑 / Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "title_zh": "Character.AI 拍卖用户私聊记录的计划遭多州总检察长质疑",
-        "title_en": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "title_original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-        "summary": null,
-        "recommend_reason_zh": "多州总检察长反对 Character.AI 拟议的破产出售，因为交易涉及逾2100万美国账户的敏感个人数据，其中210万账户注册者为未成年人。",
-        "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats",
-        "source": "TechCrunch AI",
-        "source_name": "Curated Media",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "State attorneys general are challenging Character.AI’s proposed bankruptcy sale of users’ private chats because it would transfer sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 32,
-      "persona_review": "隐私风波与写代码无关，但提醒你别把用户聊天记录当资产。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_fe3f94e40478",
-      "title": "Canva MCP——让任何 AI Agent 化身创意引擎 / Canva MCP — Turn any AI agent into a creative powerhouse",
-      "url": "https://www.producthunt.com/products/canva",
-      "primary_url": "https://www.producthunt.com/products/canva",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "e5adb32377acd1be84faf4b5472b0a56731a14e8",
-          "title": "Canva MCP——让任何 AI Agent 化身创意引擎 / Canva MCP — Turn any AI agent into a creative powerhouse",
-          "title_zh": "Canva MCP——让任何 AI Agent 化身创意引擎",
-          "title_en": "Canva MCP — Turn any AI agent into a creative powerhouse",
-          "title_original": "Canva MCP — Turn any AI agent into a creative powerhouse",
-          "summary": "Turn any AI agent into a creative powerhouse",
-          "recommend_reason_zh": "文章介绍 Canva MCP 如何把任意 AI agent 变成创作工具，但正文返回 403 Forbidden，需启用 JavaScript 和 cookies。",
-          "url": "https://www.producthunt.com/products/canva",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-24T15:05:09Z",
-          "updated_at": "2026-11-26T09:40:10Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Canva MCP is presented as a way to turn any AI agent into a creative powerhouse, but the source body returns 403 Forbidden and needs JavaScript and cookies enabled."
-          }
-        },
-        {
-          "id": "2ff5f0b6633aee0711e2f035e91899ad56254155",
-          "title": "Canva MCP 相关页面暂无法访问",
-          "title_zh": "Canva MCP 相关页面暂无法访问",
-          "title_en": "Canva MCP",
-          "title_original": "Canva MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/canva",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T09:54:50.536000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "e5adb32377acd1be84faf4b5472b0a56731a14e8",
-          "title": "Canva MCP——让任何 AI Agent 化身创意引擎 / Canva MCP — Turn any AI agent into a creative powerhouse",
-          "title_zh": "Canva MCP——让任何 AI Agent 化身创意引擎",
-          "title_en": "Canva MCP — Turn any AI agent into a creative powerhouse",
-          "title_original": "Canva MCP — Turn any AI agent into a creative powerhouse",
-          "summary": "Turn any AI agent into a creative powerhouse",
-          "recommend_reason_zh": "文章介绍 Canva MCP 如何把任意 AI agent 变成创作工具，但正文返回 403 Forbidden，需启用 JavaScript 和 cookies。",
-          "url": "https://www.producthunt.com/products/canva",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-24T15:05:09Z",
-          "updated_at": "2026-11-26T09:40:10Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Canva MCP is presented as a way to turn any AI agent into a creative powerhouse, but the source body returns 403 Forbidden and needs JavaScript and cookies enabled."
-          }
-        },
-        {
-          "id": "2ff5f0b6633aee0711e2f035e91899ad56254155",
-          "title": "Canva MCP 相关页面暂无法访问",
-          "title_zh": "Canva MCP 相关页面暂无法访问",
-          "title_en": "Canva MCP",
-          "title_original": "Canva MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/canva",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T09:54:50.536000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5427,
+      "importance": 0.5427,
+      "importance_score": 0.5427,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9829,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-25T09:54:50.536000Z",
-      "latest_at": "2026-11-26T09:40:10Z",
+      "earliest_at": "2026-11-26T21:47:45Z",
+      "latest_at": "2026-11-26T21:47:45Z",
       "primary_item": {
-        "id": "e5adb32377acd1be84faf4b5472b0a56731a14e8",
-        "title": "Canva MCP——让任何 AI Agent 化身创意引擎 / Canva MCP — Turn any AI agent into a creative powerhouse",
-        "title_zh": "Canva MCP——让任何 AI Agent 化身创意引擎",
-        "title_en": "Canva MCP — Turn any AI agent into a creative powerhouse",
-        "title_original": "Canva MCP — Turn any AI agent into a creative powerhouse",
-        "summary": "Turn any AI agent into a creative powerhouse",
-        "recommend_reason_zh": "文章介绍 Canva MCP 如何把任意 AI agent 变成创作工具，但正文返回 403 Forbidden，需启用 JavaScript 和 cookies。",
-        "url": "https://www.producthunt.com/products/canva",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "Canva MCP is presented as a way to turn any AI agent into a creative powerhouse, but the source body returns 403 Forbidden and needs JavaScript and cookies enabled."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 68,
-      "persona_review": "做 Agent 需要出图就能直接接入，省了对接设计 API；不做创意类的可以先跳过。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_c8fc7f4bab1d",
-      "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "primary_url": "https://github.com/mjmirza/app-store-compliance",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "ab3785f82f20b9c779a542fd6cf0c69510e00c68",
-          "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_zh": null,
-          "title_en": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_original": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "recommend_reason_zh": "这个开源 playbook 汇总 125 种 App Store 与 Google Play 拒审模式及修复法，为开发者提供提交前 guard、privacy manifest 和 Data safety 检查，并跟踪 117 个 EU AI Act、DSA、COPPA 等截止日期，还面向 AI coding agents 提供 skill。",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "An open playbook catalogues 125 App Store and Google Play rejection patterns with fixes, adds pre-submission privacy manifest and Data safety checks, tracks 117 deadlines such as the EU AI Act, DSA and COPPA, and ships a skill for AI coding agents."
-          }
-        },
-        {
-          "id": "eb5cdcc73397b4a7a5d39a9ff6885e7184d257f3",
-          "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_zh": null,
-          "title_en": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_original": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "recommend_reason_zh": "该开源 playbook 与预提交 guard 记录 124 种 App Store 和 Google Play 拒审模式及修复，检查 privacy manifest、Data safety，追踪 114 个含 EU AI Act、DSA、COPPA 的截止日期，并为 AI coding agents 提供 skill。",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "An open playbook and pre-submission guard catalog 124 App Store and Google Play rejection patterns with fixes, check privacy manifests and Data safety, track 114 deadlines including EU AI Act, DSA and COPPA, and include an AI coding-agent skill."
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending"
-      ],
-      "items": [
-        {
-          "id": "ab3785f82f20b9c779a542fd6cf0c69510e00c68",
-          "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_zh": null,
-          "title_en": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_original": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "recommend_reason_zh": "这个开源 playbook 汇总 125 种 App Store 与 Google Play 拒审模式及修复法，为开发者提供提交前 guard、privacy manifest 和 Data safety 检查，并跟踪 117 个 EU AI Act、DSA、COPPA 等截止日期，还面向 AI coding agents 提供 skill。",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "An open playbook catalogues 125 App Store and Google Play rejection patterns with fixes, adds pre-submission privacy manifest and Data safety checks, tracks 117 deadlines such as the EU AI Act, DSA and COPPA, and ships a skill for AI coding agents."
-          }
-        },
-        {
-          "id": "eb5cdcc73397b4a7a5d39a9ff6885e7184d257f3",
-          "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_zh": null,
-          "title_en": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "title_original": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 124 documented rejection patterns and fixes, privacy manifest and Data safety checks, 114 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-          "recommend_reason_zh": "该开源 playbook 与预提交 guard 记录 124 种 App Store 和 Google Play 拒审模式及修复，检查 privacy manifest、Data safety，追踪 114 个含 EU AI Act、DSA、COPPA 的截止日期，并为 AI coding agents 提供 skill。",
-          "url": "https://github.com/mjmirza/app-store-compliance",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "An open playbook and pre-submission guard catalog 124 App Store and Google Play rejection patterns with fixes, check privacy manifests and Data safety, track 114 deadlines including EU AI Act, DSA and COPPA, and include an AI coding-agent skill."
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-25T20:28:22.656838Z",
-      "latest_at": "2026-11-26T09:37:20.482643Z",
-      "primary_item": {
-        "id": "ab3785f82f20b9c779a542fd6cf0c69510e00c68",
-        "title": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "id": "3ca853b3da294a1aaf58f8db76531f1cf7945bc2",
+        "title": "AI made self-hosting fun again",
         "title_zh": null,
-        "title_en": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-        "title_original": "mjmirza/app-store-compliance — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-        "summary": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-        "recommend_reason_zh": "这个开源 playbook 汇总 125 种 App Store 与 Google Play 拒审模式及修复法，为开发者提供提交前 guard、privacy manifest 和 Data safety 检查，并跟踪 117 个 EU AI Act、DSA、COPPA 等截止日期，还面向 AI coding agents 提供 skill。",
-        "url": "https://github.com/mjmirza/app-store-compliance",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "An open playbook catalogues 125 App Store and Google Play rejection patterns with fixes, adds pre-submission privacy manifest and Data safety checks, tracks 117 deadlines such as the EU AI Act, DSA and COPPA, and ships a skill for AI coding agents."
-        }
+        "title_en": "AI made self-hosting fun again",
+        "title_original": "AI made self-hosting fun again",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://janlukas.blog/posts/ai-self-hosting",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
-      "persona_score": 72,
-      "persona_review": "提审前对照跑一遍，能少被拒几轮；做移动端上架的收藏备用。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
-      "story_id": "story_a9b43828aa90",
-      "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-      "url": "https://www.aibase.com/news/32548",
-      "primary_url": "https://www.aibase.com/news/32548",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_94e2d1eb2b4c",
+      "title": "追踪被人工智能治愈的疾病",
+      "url": "https://diseasescuredbyai.com",
+      "primary_url": "https://diseasescuredbyai.com",
+      "source": "diseasescuredbyai.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "78dddfb9e67fd164c561acee1689bf1880abaa95",
-          "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-          "title_zh": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+          "id": "fdcabfa31bd4db05a382fced59f883dd394c274a",
+          "title": "追踪被人工智能治愈的疾病",
+          "title_zh": "追踪被人工智能治愈的疾病",
           "title_en": null,
-          "title_original": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-          "summary": "When you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nWhen you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nWhen you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nExplore AI Frontiers",
-          "recommend_reason_zh": "Google Research 11月26日发布研究，用多智能体模拟框架和超2万样本测试12款大模型，发现AI仅凭用户一面之词判断他人真实意图时准确率显著下降，多轮对话只会让它更一致地错。",
-          "url": "https://www.aibase.com/news/32548",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-26T09:37:20.482643Z",
+          "title_original": "追踪被人工智能治愈的疾病",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://diseasescuredbyai.com",
+          "source": "diseasescuredbyai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T18:23:52.767000Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Google tested 12 models and found a blind spot: when AI only hears your side of the story, it increasingly echoes you the longer the conversation goes",
-            "summary": null,
-            "reason": "Google Research tested 12 large models on over 20,000 samples using a multi-agent simulation framework and found that judging others' true intentions from only a user's one-sided account sharply reduced accuracy, with multi-turn dialogue making the models more consistently wrong."
-          }
+          "recency_basis": null
+        },
+        {
+          "id": "8de14c02114364c7d705878055db44b00d76ead1",
+          "title": "追踪被人工智能治愈的疾病 / Tracking Diseases Cured by AI",
+          "title_zh": "追踪被人工智能治愈的疾病",
+          "title_en": "Tracking Diseases Cured by AI",
+          "title_original": "Tracking Diseases Cured by AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://diseasescuredbyai.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T17:16:41Z",
+          "updated_at": null,
+          "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Hacker News · 24h最热",
+        "diseasescuredbyai.com"
       ],
       "items": [
         {
-          "id": "78dddfb9e67fd164c561acee1689bf1880abaa95",
-          "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-          "title_zh": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+          "id": "fdcabfa31bd4db05a382fced59f883dd394c274a",
+          "title": "追踪被人工智能治愈的疾病",
+          "title_zh": "追踪被人工智能治愈的疾病",
           "title_en": null,
-          "title_original": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-          "summary": "When you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nWhen you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nWhen you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nExplore AI Frontiers",
-          "recommend_reason_zh": "Google Research 11月26日发布研究，用多智能体模拟框架和超2万样本测试12款大模型，发现AI仅凭用户一面之词判断他人真实意图时准确率显著下降，多轮对话只会让它更一致地错。",
-          "url": "https://www.aibase.com/news/32548",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-11-26T09:37:20.482643Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Google tested 12 models and found a blind spot: when AI only hears your side of the story, it increasingly echoes you the longer the conversation goes",
-            "summary": null,
-            "reason": "Google Research tested 12 large models on over 20,000 samples using a multi-agent simulation framework and found that judging others' true intentions from only a user's one-sided account sharply reduced accuracy, with multi-turn dialogue making the models more consistently wrong."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-11-26T09:37:20.482643Z",
-      "latest_at": "2026-11-26T09:37:20.482643Z",
-      "primary_item": {
-        "id": "78dddfb9e67fd164c561acee1689bf1880abaa95",
-        "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-        "title_zh": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-        "title_en": null,
-        "title_original": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
-        "summary": "When you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nWhen you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nWhen you confide in AI about workplace disputes or emotional conflicts, its agreement is not necessarily the truth. On November 26, Google Research published a\nExplore AI Frontiers",
-        "recommend_reason_zh": "Google Research 11月26日发布研究，用多智能体模拟框架和超2万样本测试12款大模型，发现AI仅凭用户一面之词判断他人真实意图时准确率显著下降，多轮对话只会让它更一致地错。",
-        "url": "https://www.aibase.com/news/32548",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "Google tested 12 models and found a blind spot: when AI only hears your side of the story, it increasingly echoes you the longer the conversation goes",
+          "title_original": "追踪被人工智能治愈的疾病",
           "summary": null,
-          "reason": "Google Research tested 12 large models on over 20,000 samples using a multi-agent simulation framework and found that judging others' true intentions from only a user's one-sided account sharply reduced accuracy, with multi-turn dialogue making the models more consistently wrong."
+          "recommend_reason_zh": null,
+          "url": "https://diseasescuredbyai.com",
+          "source": "diseasescuredbyai.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T18:23:52.767000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "8de14c02114364c7d705878055db44b00d76ead1",
+          "title": "追踪被人工智能治愈的疾病 / Tracking Diseases Cured by AI",
+          "title_zh": "追踪被人工智能治愈的疾病",
+          "title_en": "Tracking Diseases Cured by AI",
+          "title_original": "Tracking Diseases Cured by AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://diseasescuredbyai.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T17:16:41Z",
+          "updated_at": null,
+          "recency_basis": null
         }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5342,
+      "importance": 0.5342,
+      "importance_score": 0.5342,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9358,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-26T17:16:41Z",
+      "latest_at": "2026-11-26T18:23:52.767000Z",
+      "primary_item": {
+        "id": "fdcabfa31bd4db05a382fced59f883dd394c274a",
+        "title": "追踪被人工智能治愈的疾病",
+        "title_zh": "追踪被人工智能治愈的疾病",
+        "title_en": null,
+        "title_original": "追踪被人工智能治愈的疾病",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://diseasescuredbyai.com",
+        "source": "diseasescuredbyai.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 47,
-      "persona_review": "谄媚偏差被量化了而已，做对话产品时加个反向质询，不用今天动手。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
@@ -1700,15 +1774,10 @@
           "site_id": "buzzing",
           "published_at": "2026-11-26T06:07:38.287000Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "OpenAI cuts GPT-6.2 usage: Astra now hits its usage cap 40% faster, and Sol 25% faster",
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         },
         {
-          "id": "e143cc2b26c2ed0339452f8d1759476310d1ad4d",
+          "id": "7b16b829f62b26d3dc0b371f746756a2b1f7f07f",
           "title": "OpenAI 削减 GPT-6.2 的使用量：Astra 达到使用上限的速度加快了 40%，Sol 加快了 25% / OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
           "title_zh": "OpenAI 削减 GPT-6.2 的使用量：Astra 达到使用上限的速度加快了 40%，Sol 加快了 25%",
           "title_en": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
@@ -1716,17 +1785,12 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-          "source": "Hacker News (黑客新闻)",
-          "source_name": "Info Flow",
-          "site_id": "iris",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-11-26T03:36:58Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         },
         {
           "id": "17a54b6e0ddd3541e51544ad7fe32ef4082951a4",
@@ -1742,17 +1806,12 @@
           "site_id": "newsnow",
           "published_at": "2026-11-26T03:36:58Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News (黑客新闻)",
+        "Hacker News · 24h最热",
         "hackernews",
         "twitter.com"
       ],
@@ -1771,15 +1830,10 @@
           "site_id": "buzzing",
           "published_at": "2026-11-26T06:07:38.287000Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "OpenAI cuts GPT-6.2 usage: Astra now hits its usage cap 40% faster, and Sol 25% faster",
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         },
         {
-          "id": "e143cc2b26c2ed0339452f8d1759476310d1ad4d",
+          "id": "7b16b829f62b26d3dc0b371f746756a2b1f7f07f",
           "title": "OpenAI 削减 GPT-6.2 的使用量：Astra 达到使用上限的速度加快了 40%，Sol 加快了 25% / OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
           "title_zh": "OpenAI 削减 GPT-6.2 的使用量：Astra 达到使用上限的速度加快了 40%，Sol 加快了 25%",
           "title_en": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
@@ -1787,17 +1841,12 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-          "source": "Hacker News (黑客新闻)",
-          "source_name": "Info Flow",
-          "site_id": "iris",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-11-26T03:36:58Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         },
         {
           "id": "17a54b6e0ddd3541e51544ad7fe32ef4082951a4",
@@ -1813,25 +1862,20 @@
           "site_id": "newsnow",
           "published_at": "2026-11-26T03:36:58Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5619,
-      "importance": 0.5619,
-      "importance_score": 0.5619,
+      "score": 0.5319,
+      "importance": 0.5319,
+      "importance_score": 0.5319,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9508,
+        "recency": 0.7838,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1850,195 +1894,38 @@
         "recommend_reason_zh": null,
         "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
         "source": "twitter.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": "OpenAI cuts GPT-6.2 usage: Astra now hits its usage cap 40% faster, and Sol 25% faster",
-          "summary": null,
-          "reason": null
-        }
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 48,
-      "persona_review": "配额收紧会影响批量调用规划，但目前只有推文，无官方文档，先别动架构。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
-      "story_id": "story_1eca65dd42d6",
-      "title": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板 / 3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-      "url": "https://www.producthunt.com/products/3way-social",
-      "primary_url": "https://www.producthunt.com/products/3way-social",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "b911ce93305b7e4e066d32e8767e493448e1dda0",
-          "title": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板 / 3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-          "title_zh": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板",
-          "title_en": "3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-          "title_original": "3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-          "summary": "Ask your AI to find link partners. You approve the deals.",
-          "recommend_reason_zh": "原文正文并不是文章内容，而是一个 CAPTCHA 安全验证页面，只有“Performing security verification”这类提示，没有任何关于 3way.Social MCP 的具体事实、数字或细节，因此无法据此写出一句符合要求的、基于原文事实的推荐语。",
-          "url": "https://www.producthunt.com/products/3way-social",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-23T18:57:44Z",
-          "updated_at": "2026-11-26T04:19:39Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "3way.Social MCP pitches a workflow where your AI surfaces link partners while you keep final approval on every deal, though the page itself returns only a security-verification screen."
-          }
-        },
-        {
-          "id": "31c519a94319579a44aa53178e9a4b94d2e37366",
-          "title": "3way.Social MCP 页面需通过安全验证",
-          "title_zh": "3way.Social MCP 页面需通过安全验证",
-          "title_en": "3way.Social MCP",
-          "title_original": "3way.Social MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/3way-social",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T20:09:31.207000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "b911ce93305b7e4e066d32e8767e493448e1dda0",
-          "title": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板 / 3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-          "title_zh": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板",
-          "title_en": "3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-          "title_original": "3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-          "summary": "Ask your AI to find link partners. You approve the deals.",
-          "recommend_reason_zh": "原文正文并不是文章内容，而是一个 CAPTCHA 安全验证页面，只有“Performing security verification”这类提示，没有任何关于 3way.Social MCP 的具体事实、数字或细节，因此无法据此写出一句符合要求的、基于原文事实的推荐语。",
-          "url": "https://www.producthunt.com/products/3way-social",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-23T18:57:44Z",
-          "updated_at": "2026-11-26T04:19:39Z",
-          "recency_basis": "updated_at",
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "3way.Social MCP pitches a workflow where your AI surfaces link partners while you keep final approval on every deal, though the page itself returns only a security-verification screen."
-          }
-        },
-        {
-          "id": "31c519a94319579a44aa53178e9a4b94d2e37366",
-          "title": "3way.Social MCP 页面需通过安全验证",
-          "title_zh": "3way.Social MCP 页面需通过安全验证",
-          "title_en": "3way.Social MCP",
-          "title_original": "3way.Social MCP",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/3way-social",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T20:09:31.207000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.581,
-      "importance": 0.581,
-      "importance_score": 0.581,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9264,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-25T20:09:31.207000Z",
-      "latest_at": "2026-11-26T04:19:39Z",
-      "primary_item": {
-        "id": "b911ce93305b7e4e066d32e8767e493448e1dda0",
-        "title": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板 / 3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-        "title_zh": "3way.Social MCP — 让 AI 帮你找友情链接伙伴，成不成由你拍板",
-        "title_en": "3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-        "title_original": "3way.Social MCP — Ask your AI to find link partners. You approve the deals.",
-        "summary": "Ask your AI to find link partners. You approve the deals.",
-        "recommend_reason_zh": "原文正文并不是文章内容，而是一个 CAPTCHA 安全验证页面，只有“Performing security verification”这类提示，没有任何关于 3way.Social MCP 的具体事实、数字或细节，因此无法据此写出一句符合要求的、基于原文事实的推荐语。",
-        "url": "https://www.producthunt.com/products/3way-social",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "3way.Social MCP pitches a workflow where your AI surfaces link partners while you keep final approval on every deal, though the page itself returns only a security-verification screen."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 52,
-      "persona_review": "做外链的可以拿来省点找人的功夫，但受众窄，普通开发者用不上。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_9b0d60c572bb",
-      "title": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
-      "url": "https://www.aibase.com/news/32547",
-      "primary_url": "https://www.aibase.com/news/32547",
+      "story_id": "story_a9b43828aa90",
+      "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+      "url": "https://www.aibase.com/news/32548",
+      "primary_url": "https://www.aibase.com/news/32548",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "98cc17b52058d8857392ccf43b5bae81a4b14440",
-          "title": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
-          "title_zh": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+          "id": "78dddfb9e67fd164c561acee1689bf1880abaa95",
+          "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+          "title_zh": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
           "title_en": null,
-          "title_original": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+          "title_original": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
           "summary": null,
-          "recommend_reason_zh": "Zhejiang Satellite TV与Volcano Engine合作首批10档AI综艺，正片已进入制作，用Seedance 2.5生成低分辨率样片。",
-          "url": "https://www.aibase.com/news/32547",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32548",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-26T05:04:39.668294Z",
+          "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "10 AI variety shows are coming! Zhejiang TV brings in Seedance2.5 for program production",
-            "summary": null,
-            "reason": "Zhejiang Satellite TV is partnering with Volcano Engine to produce a first batch of 10 AI variety shows, whose main episodes are already in production, using Seedance 2.5 to generate low-resolution sample footage."
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 1,
@@ -2047,404 +1934,176 @@
       ],
       "items": [
         {
-          "id": "98cc17b52058d8857392ccf43b5bae81a4b14440",
-          "title": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
-          "title_zh": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+          "id": "78dddfb9e67fd164c561acee1689bf1880abaa95",
+          "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+          "title_zh": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
           "title_en": null,
-          "title_original": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+          "title_original": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
           "summary": null,
-          "recommend_reason_zh": "Zhejiang Satellite TV与Volcano Engine合作首批10档AI综艺，正片已进入制作，用Seedance 2.5生成低分辨率样片。",
-          "url": "https://www.aibase.com/news/32547",
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32548",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-11-26T05:04:39.668294Z",
+          "published_at": "2026-11-26T09:37:20.482643Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "10 AI variety shows are coming! Zhejiang TV brings in Seedance2.5 for program production",
-            "summary": null,
-            "reason": "Zhejiang Satellite TV is partnering with Volcano Engine to produce a first batch of 10 AI variety shows, whose main episodes are already in production, using Seedance 2.5 to generate low-resolution sample footage."
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7562,
-      "importance": 0.7562,
-      "importance_score": 0.7562,
+      "score": 0.736,
+      "importance": 0.736,
+      "importance_score": 0.736,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9365,
+        "recency": 0.8244,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-11-26T05:04:39.668294Z",
-      "latest_at": "2026-11-26T05:04:39.668294Z",
+      "earliest_at": "2026-11-26T09:37:20.482643Z",
+      "latest_at": "2026-11-26T09:37:20.482643Z",
       "primary_item": {
-        "id": "98cc17b52058d8857392ccf43b5bae81a4b14440",
-        "title": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
-        "title_zh": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+        "id": "78dddfb9e67fd164c561acee1689bf1880abaa95",
+        "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+        "title_zh": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
         "title_en": null,
-        "title_original": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+        "title_original": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
         "summary": null,
-        "recommend_reason_zh": "Zhejiang Satellite TV与Volcano Engine合作首批10档AI综艺，正片已进入制作，用Seedance 2.5生成低分辨率样片。",
-        "url": "https://www.aibase.com/news/32547",
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32548",
         "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "10 AI variety shows are coming! Zhejiang TV brings in Seedance2.5 for program production",
-          "summary": null,
-          "reason": "Zhejiang Satellite TV is partnering with Volcano Engine to produce a first batch of 10 AI variety shows, whose main episodes are already in production, using Seedance 2.5 to generate low-resolution sample footage."
-        }
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
-      "persona_score": 34,
-      "persona_review": "电视台拿视频模型做综艺，没提接口、价格和可用性，对开发者只是围观。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     },
     {
-      "story_id": "story_3b1d371ffaae",
-      "title": "Anthropic 发布的 GRH 精益验证的简短版本",
-      "url": "https://github.com/lsernau/grh-lean",
-      "primary_url": "https://github.com/lsernau/grh-lean",
-      "source": "github.com",
+      "story_id": "story_2111a340e12b",
+      "title": "Moat：您的 OpenRouter 替代方案",
+      "url": "https://commandcode.ai/moat",
+      "primary_url": "https://commandcode.ai/moat",
+      "source": "commandcode.ai",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "3c2734480629e299fdd51dc49557b9128a9daf4a",
-          "title": "Anthropic 发布的 GRH 精益验证的简短版本",
-          "title_zh": "Anthropic 发布的 GRH 精益验证的简短版本",
+          "id": "01140fd2dbfa741f02e805dba26cfef5eff3d6e0",
+          "title": "Moat：您的 OpenRouter 替代方案",
+          "title_zh": "Moat：您的 OpenRouter 替代方案",
           "title_en": null,
-          "title_original": "Anthropic 发布的 GRH 精益验证的简短版本",
+          "title_original": "Moat：您的 OpenRouter 替代方案",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/lsernau/grh-lean",
-          "source": "github.com",
+          "url": "https://commandcode.ai/moat",
+          "source": "commandcode.ai",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-11-25T22:55:35.524000Z",
+          "published_at": "2026-11-26T12:15:39.579000Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Anthropic's short version of the GRH Lean verification",
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         },
         {
-          "id": "f59d1e6b2f0906a1ebc36aaf115b2d117b2111ac",
-          "title": "Anthropic 发布的 GRH 精益验证的简短版本 / Much shorter version of GRH Lean verification from Anthropic",
-          "title_zh": "Anthropic 发布的 GRH 精益验证的简短版本",
-          "title_en": "Much shorter version of GRH Lean verification from Anthropic",
-          "title_original": "Much shorter version of GRH Lean verification from Anthropic",
+          "id": "2697559e36f4e7e5336ba5f26051b5d8cb5d8383",
+          "title": "Moat：您的 OpenRouter 替代方案 / Moat: OpenRouter replacement",
+          "title_zh": "Moat：您的 OpenRouter 替代方案",
+          "title_en": "Moat: OpenRouter replacement",
+          "title_original": "Moat: OpenRouter replacement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/lsernau/grh-lean",
-          "source": "Hacker News (黑客新闻)",
-          "source_name": "Info Flow",
-          "site_id": "iris",
-          "published_at": "2026-11-25T21:48:10Z",
+          "url": "https://commandcode.ai/moat",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T06:32:48Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a504151065ef7ed7fcfaf2446e07757b4346f198",
-          "title": "Anthropic 推出大幅精简版的 GRH Lean 验证 / Much shorter version of GRH Lean verification from Anthropic",
-          "title_zh": "Anthropic 推出大幅精简版的 GRH Lean 验证",
-          "title_en": "Much shorter version of GRH Lean verification from Anthropic",
-          "title_original": "Much shorter version of GRH Lean verification from Anthropic",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50648050",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T21:48:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News (黑客新闻)",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "3c2734480629e299fdd51dc49557b9128a9daf4a",
-          "title": "Anthropic 发布的 GRH 精益验证的简短版本",
-          "title_zh": "Anthropic 发布的 GRH 精益验证的简短版本",
-          "title_en": null,
-          "title_original": "Anthropic 发布的 GRH 精益验证的简短版本",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/lsernau/grh-lean",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-25T22:55:35.524000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Anthropic's short version of the GRH Lean verification",
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "f59d1e6b2f0906a1ebc36aaf115b2d117b2111ac",
-          "title": "Anthropic 发布的 GRH 精益验证的简短版本 / Much shorter version of GRH Lean verification from Anthropic",
-          "title_zh": "Anthropic 发布的 GRH 精益验证的简短版本",
-          "title_en": "Much shorter version of GRH Lean verification from Anthropic",
-          "title_original": "Much shorter version of GRH Lean verification from Anthropic",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/lsernau/grh-lean",
-          "source": "Hacker News (黑客新闻)",
-          "source_name": "Info Flow",
-          "site_id": "iris",
-          "published_at": "2026-11-25T21:48:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "a504151065ef7ed7fcfaf2446e07757b4346f198",
-          "title": "Anthropic 推出大幅精简版的 GRH Lean 验证 / Much shorter version of GRH Lean verification from Anthropic",
-          "title_zh": "Anthropic 推出大幅精简版的 GRH Lean 验证",
-          "title_en": "Much shorter version of GRH Lean verification from Anthropic",
-          "title_original": "Much shorter version of GRH Lean verification from Anthropic",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50648050",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T21:48:10Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.545,
-      "importance": 0.545,
-      "importance_score": 0.545,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8569,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-25T21:48:10Z",
-      "latest_at": "2026-11-25T22:55:35.524000Z",
-      "primary_item": {
-        "id": "3c2734480629e299fdd51dc49557b9128a9daf4a",
-        "title": "Anthropic 发布的 GRH 精益验证的简短版本",
-        "title_zh": "Anthropic 发布的 GRH 精益验证的简短版本",
-        "title_en": null,
-        "title_original": "Anthropic 发布的 GRH 精益验证的简短版本",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/lsernau/grh-lean",
-        "source": "github.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": "Anthropic's short version of the GRH Lean verification",
-          "summary": null,
-          "reason": null
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 38,
-      "persona_review": "Lean 形式化验证的数学小仓库，除非你写 mathlib，否则看个热闹就行。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
-      }
-    },
-    {
-      "story_id": "story_3a63c396fb42",
-      "title": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "source": "Hacker News (黑客新闻)",
-      "source_name": "Info Flow",
-      "sources": [
-        {
-          "id": "931cdcff8f687bab06bbf07202aed38af6695a8e",
-          "title": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features",
-          "title_zh": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop",
-          "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-          "title_original": "The New York Times warns photographers not to update Photoshop over AI features",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-          "source": "Hacker News (黑客新闻)",
-          "source_name": "Info Flow",
-          "site_id": "iris",
-          "published_at": "2026-11-25T21:18:02Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
-        },
-        {
-          "id": "240cfdd54a76f2ebf66bd26404ed1e54c677f910",
-          "title": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features",
-          "title_zh": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop",
-          "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-          "title_original": "The New York Times warns photographers not to update Photoshop over AI features",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50647673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T21:18:02Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News (黑客新闻)",
-        "hackernews"
+        "Hacker News · 24h最热",
+        "commandcode.ai"
       ],
       "items": [
         {
-          "id": "931cdcff8f687bab06bbf07202aed38af6695a8e",
-          "title": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features",
-          "title_zh": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop",
-          "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-          "title_original": "The New York Times warns photographers not to update Photoshop over AI features",
+          "id": "01140fd2dbfa741f02e805dba26cfef5eff3d6e0",
+          "title": "Moat：您的 OpenRouter 替代方案",
+          "title_zh": "Moat：您的 OpenRouter 替代方案",
+          "title_en": null,
+          "title_original": "Moat：您的 OpenRouter 替代方案",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-          "source": "Hacker News (黑客新闻)",
-          "source_name": "Info Flow",
-          "site_id": "iris",
-          "published_at": "2026-11-25T21:18:02Z",
+          "url": "https://commandcode.ai/moat",
+          "source": "commandcode.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-11-26T12:15:39.579000Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         },
         {
-          "id": "240cfdd54a76f2ebf66bd26404ed1e54c677f910",
-          "title": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features",
-          "title_zh": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop",
-          "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-          "title_original": "The New York Times warns photographers not to update Photoshop over AI features",
+          "id": "2697559e36f4e7e5336ba5f26051b5d8cb5d8383",
+          "title": "Moat：您的 OpenRouter 替代方案 / Moat: OpenRouter replacement",
+          "title_zh": "Moat：您的 OpenRouter 替代方案",
+          "title_en": "Moat: OpenRouter replacement",
+          "title_original": "Moat: OpenRouter replacement",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50647673",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-25T21:18:02Z",
+          "url": "https://commandcode.ai/moat",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-26T06:32:48Z",
           "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": null
-          }
+          "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5165,
-      "importance": 0.5165,
-      "importance_score": 0.5165,
+      "score": 0.52,
+      "importance": 0.52,
+      "importance_score": 0.52,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.837,
+        "recency": 0.8564,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-25T21:18:02Z",
-      "latest_at": "2026-11-25T21:18:02Z",
+      "earliest_at": "2026-11-26T06:32:48Z",
+      "latest_at": "2026-11-26T12:15:39.579000Z",
       "primary_item": {
-        "id": "931cdcff8f687bab06bbf07202aed38af6695a8e",
-        "title": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop / The New York Times warns photographers not to update Photoshop over AI features",
-        "title_zh": "The New York Times 警告摄影师：不要因为 AI 功能而升级 Photoshop",
-        "title_en": "The New York Times warns photographers not to update Photoshop over AI features",
-        "title_original": "The New York Times warns photographers not to update Photoshop over AI features",
+        "id": "01140fd2dbfa741f02e805dba26cfef5eff3d6e0",
+        "title": "Moat：您的 OpenRouter 替代方案",
+        "title_zh": "Moat：您的 OpenRouter 替代方案",
+        "title_en": null,
+        "title_original": "Moat：您的 OpenRouter 替代方案",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-        "source": "Hacker News (黑客新闻)",
-        "source_name": "Info Flow",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": null
-        }
+        "url": "https://commandcode.ai/moat",
+        "source": "commandcode.ai",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 55,
-      "persona_review": "用 Adobe 的先别急着点更新，条款可能允许拿你的作品训练 AI，等权利归属说清楚再说。",
+      "persona_score": 1,
       "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-11-26T09:51:58.512248Z"
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-26T23:19:32.930675Z"
       }
     }
   ]
