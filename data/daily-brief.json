@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:16:26.358000Z",
+  "generated_at": "2026-11-29T21:48:36.385831Z",
   "window_hours": 24,
   "total_items": 7,
   "items": [
@@ -52,21 +52,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7576,
-      "importance": 0.7576,
-      "importance_score": 0.7576,
+      "score": 0.7401,
+      "importance": 0.7401,
+      "importance_score": 0.7401,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9444,
+        "recency": 0.847,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-29T10:18:37Z",
       "latest_at": "2026-11-29T10:18:37Z",
@@ -86,7 +85,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
+        "scored_at": "2026-11-29T21:52:24.135181Z"
       }
     },
     {
@@ -138,21 +137,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7575,
-      "importance": 0.7575,
-      "importance_score": 0.7575,
+      "score": 0.74,
+      "importance": 0.74,
+      "importance_score": 0.74,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9441,
+        "recency": 0.8468,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-29T10:17:28Z",
       "latest_at": "2026-11-29T10:17:28Z",
@@ -172,11 +170,11 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
+        "scored_at": "2026-11-29T21:52:24.135181Z"
       }
     },
     {
-      "story_id": "story_b18ee601d5c7",
+      "story_id": "story_ee6aebb2957f",
       "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
       "url": "https://www.producthunt.com/products/voice-cursor",
       "primary_url": "https://www.producthunt.com/products/voice-cursor",
@@ -196,7 +194,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-26T11:18:18Z",
-          "updated_at": "2026-11-29T14:17:46Z",
+          "updated_at": "2026-11-29T21:44:16Z",
           "recency_basis": "updated_at"
         },
         {
@@ -235,7 +233,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-11-26T11:18:18Z",
-          "updated_at": "2026-11-29T14:17:46Z",
+          "updated_at": "2026-11-29T21:44:16Z",
           "recency_basis": "updated_at"
         },
         {
@@ -247,124 +245,6 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.producthunt.com/products/voice-cursor",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:19:55.445000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T14:17:46Z",
-      "latest_at": "2026-11-29T14:19:55.445000Z",
-      "primary_item": {
-        "id": "fde32b066eedc0bb35f1001fe2033871587d6da4",
-        "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
-        "title_zh": "语音Cursor — 对您的计算机说话。它处理其余的事情",
-        "title_en": "Voice Cursor — Speak to your computer. It handles the rest",
-        "title_original": "Voice Cursor — Speak to your computer. It handles the rest",
-        "summary": "Speak to your computer. It handles the rest",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/voice-cursor",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
-      }
-    },
-    {
-      "story_id": "story_4e2d560f3880",
-      "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-      "url": "https://www.producthunt.com/products/contentin",
-      "primary_url": "https://www.producthunt.com/products/contentin",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
-          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
-          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-14T10:37:22Z",
-          "updated_at": "2026-11-29T14:12:19Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
-          "title": "ContentIn for Agents",
-          "title_zh": null,
-          "title_en": "ContentIn for Agents",
-          "title_original": "ContentIn for Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:19:55.445000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
-          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
-          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-14T10:37:22Z",
-          "updated_at": "2026-11-29T14:12:19Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
-          "title": "ContentIn for Agents",
-          "title_zh": null,
-          "title_en": "ContentIn for Agents",
-          "title_original": "ContentIn for Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/contentin",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
@@ -390,8 +270,244 @@
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-29T14:12:19Z",
-      "latest_at": "2026-11-29T14:19:55.445000Z",
+      "earliest_at": "2026-11-29T14:19:55.445000Z",
+      "latest_at": "2026-11-29T21:44:16Z",
+      "primary_item": {
+        "id": "fde32b066eedc0bb35f1001fe2033871587d6da4",
+        "title": "语音Cursor — 对您的计算机说话。它处理其余的事情 / Voice Cursor — Speak to your computer. It handles the rest",
+        "title_zh": "语音Cursor — 对您的计算机说话。它处理其余的事情",
+        "title_en": "Voice Cursor — Speak to your computer. It handles the rest",
+        "title_original": "Voice Cursor — Speak to your computer. It handles the rest",
+        "summary": "Speak to your computer. It handles the rest",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/voice-cursor",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T21:52:24.135181Z"
+      }
+    },
+    {
+      "story_id": "story_7cef53f81f93",
+      "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+      "url": "https://www.producthunt.com/products/munito-ai",
+      "primary_url": "https://www.producthunt.com/products/munito-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+          "title_en": "Munito AI — EU inference API for open models, private by default",
+          "title_original": "Munito AI — EU inference API for open models, private by default",
+          "summary": "EU inference API for open models, private by default",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-27T22:38:15Z",
+          "updated_at": "2026-11-29T21:17:10Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
+          "title": "Munito AI",
+          "title_zh": null,
+          "title_en": "Munito AI",
+          "title_original": "Munito AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:19:55.445000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+          "title_en": "Munito AI — EU inference API for open models, private by default",
+          "title_original": "Munito AI — EU inference API for open models, private by default",
+          "summary": "EU inference API for open models, private by default",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-27T22:38:15Z",
+          "updated_at": "2026-11-29T21:17:10Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
+          "title": "Munito AI",
+          "title_zh": null,
+          "title_en": "Munito AI",
+          "title_original": "Munito AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/munito-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:19:55.445000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5928,
+      "importance": 0.5928,
+      "importance_score": 0.5928,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9925,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T14:19:55.445000Z",
+      "latest_at": "2026-11-29T21:17:10Z",
+      "primary_item": {
+        "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
+        "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
+        "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
+        "title_en": "Munito AI — EU inference API for open models, private by default",
+        "title_original": "Munito AI — EU inference API for open models, private by default",
+        "summary": "EU inference API for open models, private by default",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/munito-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T21:52:24.135181Z"
+      }
+    },
+    {
+      "story_id": "story_4ef7655d7941",
+      "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+      "url": "https://www.producthunt.com/products/contentin",
+      "primary_url": "https://www.producthunt.com/products/contentin",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
+          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
+          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-14T10:37:22Z",
+          "updated_at": "2026-11-29T20:41:40Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
+          "title": "ContentIn for Agents",
+          "title_zh": null,
+          "title_en": "ContentIn for Agents",
+          "title_original": "ContentIn for Agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:19:55.445000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "776edb25c9f0097dedc96debee20db304e8950b0",
+          "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_zh": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子",
+          "title_en": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "title_original": "ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-14T10:37:22Z",
+          "updated_at": "2026-11-29T20:41:40Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9a0f88596bdb578d12b8612ae57c97fda52b95c2",
+          "title": "ContentIn for Agents",
+          "title_zh": null,
+          "title_en": "ContentIn for Agents",
+          "title_original": "ContentIn for Agents",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/contentin",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T14:19:55.445000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5913,
+      "importance": 0.5913,
+      "importance_score": 0.5913,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.984,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T14:19:55.445000Z",
+      "latest_at": "2026-11-29T20:41:40Z",
       "primary_item": {
         "id": "776edb25c9f0097dedc96debee20db304e8950b0",
         "title": "ContentIn for Agents — 免费安排来自 Claude 或 ChatGPT 的 LinkedIn 帖子 / ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free",
@@ -408,7 +524,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
+        "scored_at": "2026-11-29T21:52:24.135181Z"
       }
     },
     {
@@ -493,15 +609,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5451,
-      "importance": 0.5451,
-      "importance_score": 0.5451,
+      "score": 0.5266,
+      "importance": 0.5266,
+      "importance_score": 0.5266,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9963,
+        "recency": 0.8936,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -526,125 +642,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
-      }
-    },
-    {
-      "story_id": "story_6d321428e126",
-      "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-      "url": "https://www.producthunt.com/products/munito-ai",
-      "primary_url": "https://www.producthunt.com/products/munito-ai",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-          "title_en": "Munito AI — EU inference API for open models, private by default",
-          "title_original": "Munito AI — EU inference API for open models, private by default",
-          "summary": "EU inference API for open models, private by default",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T13:14:55Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
-          "title": "Munito AI",
-          "title_zh": null,
-          "title_en": "Munito AI",
-          "title_original": "Munito AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:19:55.445000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-          "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-          "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-          "title_en": "Munito AI — EU inference API for open models, private by default",
-          "title_original": "Munito AI — EU inference API for open models, private by default",
-          "summary": "EU inference API for open models, private by default",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-27T22:38:15Z",
-          "updated_at": "2026-11-29T13:14:55Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "a5765737988e2c1717bd5dd5c4d964cbc65f9eb3",
-          "title": "Munito AI",
-          "title_zh": null,
-          "title_en": "Munito AI",
-          "title_original": "Munito AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/munito-ai",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T14:19:55.445000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5916,
-      "importance": 0.5916,
-      "importance_score": 0.5916,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9853,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T13:14:55Z",
-      "latest_at": "2026-11-29T14:19:55.445000Z",
-      "primary_item": {
-        "id": "caa79add0fcdc1d3da271ed3d31cb0b1724b9ee2",
-        "title": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有 / Munito AI — EU inference API for open models, private by default",
-        "title_zh": "Munito AI — 用于开放模型的欧盟推理 API，默认为私有",
-        "title_en": "Munito AI — EU inference API for open models, private by default",
-        "title_original": "Munito AI — EU inference API for open models, private by default",
-        "summary": "EU inference API for open models, private by default",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/munito-ai",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
+        "scored_at": "2026-11-29T21:52:24.135181Z"
       }
     },
     {
@@ -729,15 +727,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5444,
-      "importance": 0.5444,
-      "importance_score": 0.5444,
+      "score": 0.5259,
+      "importance": 0.5259,
+      "importance_score": 0.5259,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.992,
+        "recency": 0.8897,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -762,7 +760,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T14:20:12.900448Z"
+        "scored_at": "2026-11-29T21:52:24.135181Z"
       }
     }
   ]
