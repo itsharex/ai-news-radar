@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T09:53:04.030966Z",
-  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:57:10.735766Z",
+  "date": "2026-12-01",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-11-30T09:52:23.060520Z"
+      "observed_at": "2026-11-30T16:56:27.397675Z"
     },
     {
-      "id": "project_6ed10a3ff6e2",
-      "project_name": "Episode",
-      "url": "https://www.producthunt.com/products/episode-2",
-      "summary": "Import Claude or Figma pages and A/B test them live",
+      "id": "project_42427f2cb301",
+      "project_name": "MAI Cyber 2 Flash",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "summary": "Microsoft’s low-cost security AI with a 1M-token context",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Import Claude or Figma pages and A/B test them live」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Import Claude or Figma pages and A/B test them live\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-23T15:55:39Z",
-      "updated_at": "2026-11-30T09:52:08Z",
+      "recommend_reason_zh": "体验它主打的「Microsoft’s low-cost security AI with a 1M-token context」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Microsoft’s low-cost security AI with a 1M-token context\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-18T16:19:04Z",
+      "updated_at": "2026-11-30T16:56:04Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-11-30T09:52:54.072981Z"
+      "observed_at": "2026-11-30T16:57:02.072967Z"
     },
     {
       "id": "project_1555ed6bcb12",
@@ -43,7 +43,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-11-30T09:52:23.060520Z"
+      "observed_at": "2026-11-30T16:56:27.397675Z"
     },
     {
       "id": "project_0d734695f88c",
@@ -55,9 +55,9 @@
       "recommend_reason_zh": "体验它主打的「Helps stores get their products recommended by AI」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Helps stores get their products recommended by AI\") and see whether it solves a problem you have right now.",
       "published_at": "2026-11-23T18:08:21Z",
-      "updated_at": "2026-11-30T09:51:19Z",
+      "updated_at": "2026-11-30T16:55:38Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-11-30T09:52:54.072981Z"
+      "observed_at": "2026-11-30T16:57:02.072967Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 1858,
+      "duration_ms": 1784,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 127,
+      "duration_ms": 122,
       "error": null
     }
   ]
