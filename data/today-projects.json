@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T22:48:55.447994Z",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-03T16:39:40.277135Z",
+  "date": "2026-12-04",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-02T22:45:13.109836Z"
+      "observed_at": "2026-12-03T16:35:55.257586Z"
     },
     {
-      "id": "project_91ff44ab628c",
-      "project_name": "Landbase",
-      "url": "https://www.producthunt.com/products/landbase",
-      "summary": "Go beyond web search with business data built for AI agents.",
+      "id": "project_43e28d4ad370",
+      "project_name": "Rook for Agent Assurance",
+      "url": "https://www.producthunt.com/products/lambdatest",
+      "summary": "Test your AI agents across workflows, tools and actions",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Go beyond web search with business data built for AI agents」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Go beyond web search with business data built for AI agents\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-18T19:25:37Z",
-      "updated_at": "2026-12-02T22:48:08Z",
+      "recommend_reason_zh": "体验它主打的「Test your AI agents across workflows, tools and actions」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Test your AI agents across workflows, tools and actions\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-26T12:56:24Z",
+      "updated_at": "2026-12-03T16:39:10Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-02T22:48:44.596930Z"
+      "observed_at": "2026-12-03T16:39:31.308290Z"
     },
     {
       "id": "project_1555ed6bcb12",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-02T22:45:13.109836Z"
+      "observed_at": "2026-12-03T16:35:55.257586Z"
     },
     {
-      "id": "project_ea3a31222599",
-      "project_name": "Wellows 2.0",
-      "url": "https://www.producthunt.com/products/wellows-3",
-      "summary": "Get cited in ChatGPT and Google AI, and stay cited",
+      "id": "project_a0a70ff04f6e",
+      "project_name": "AltaSec",
+      "url": "https://www.producthunt.com/products/altasec",
+      "summary": "Quality and security testing for AI chat and voice agents",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Get cited in ChatGPT and Google AI, and stay cited」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Get cited in ChatGPT and Google AI, and stay cited\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-11-27T12:08:36Z",
-      "updated_at": "2026-12-02T22:47:53Z",
+      "recommend_reason_zh": "体验它主打的「Quality and security testing for AI chat and voice agents」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Quality and security testing for AI chat and voice agents\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-11-02T15:19:06Z",
+      "updated_at": "2026-12-03T16:35:18Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-02T22:48:44.596930Z"
+      "observed_at": "2026-12-03T16:39:31.308290Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 214,
+      "duration_ms": 1708,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 117,
+      "duration_ms": 121,
       "error": null
     }
   ]
