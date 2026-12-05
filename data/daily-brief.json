@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:57:47.479798Z",
+  "generated_at": "2026-12-05T04:22:50.153819Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8486,
-      "importance": 0.8486,
-      "importance_score": 0.8486,
+      "score": 0.8377,
+      "importance": 0.8377,
+      "importance_score": 0.8377,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9811,
+        "recency": 0.9205,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8393,
-      "importance": 0.8393,
-      "importance_score": 0.8393,
+      "score": 0.8295,
+      "importance": 0.8295,
+      "importance_score": 0.8295,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.885,
+        "recency": 0.8303,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8324,
-      "importance": 0.8324,
-      "importance_score": 0.8324,
+      "score": 0.8225,
+      "importance": 0.8225,
+      "importance_score": 0.8225,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8914,
+        "recency": 0.8363,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8442,
-      "importance": 0.8442,
-      "importance_score": 0.8442,
+      "score": 0.8336,
+      "importance": 0.8336,
+      "importance_score": 0.8336,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9567,
+        "recency": 0.8976,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,94 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
-      }
-    },
-    {
-      "story_id": "story_08b13831b2dc",
-      "title": "Codex CLI 0.174.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
-          "title": "Codex CLI 0.174.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.174.0",
-          "title_original": "Codex CLI 0.174.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
-          "title": "Codex CLI 0.174.0",
-          "title_zh": null,
-          "title_en": "Codex CLI 0.174.0",
-          "title_original": "Codex CLI 0.174.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8133,
-      "importance": 0.8133,
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7075,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T00:00:00Z",
-      "latest_at": "2026-12-04T00:00:00Z",
-      "primary_item": {
-        "id": "587afd7c8750dc01cba7bf3366f2b09ccb6c89b0",
-        "title": "Codex CLI 0.174.0",
-        "title_zh": null,
-        "title_en": "Codex CLI 0.174.0",
-        "title_original": "Codex CLI 0.174.0",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -487,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8421,
-      "importance": 0.8421,
-      "importance_score": 0.8421,
+      "score": 0.8311,
+      "importance": 0.8311,
+      "importance_score": 0.8311,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9895,
+        "recency": 0.9284,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,181 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
-      }
-    },
-    {
-      "story_id": "story_aec446950507",
-      "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "primary_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
-          "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
-          "title_zh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
-          "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-          "title_original": "Sierra completes 3 months of work in 2 days with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
-          "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
-          "title_zh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
-          "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-          "title_original": "Sierra completes 3 months of work in 2 days with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8073,
-      "importance": 0.8073,
-      "importance_score": 0.8073,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7075,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T00:00:00Z",
-      "latest_at": "2026-12-04T00:00:00Z",
-      "primary_item": {
-        "id": "222f8864ad610f678823909aa94b66cea7a9c1d7",
-        "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作 / Sierra completes 3 months of work in 2 days with Codex",
-        "title_zh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
-        "title_en": "Sierra completes 3 months of work in 2 days with Codex",
-        "title_original": "Sierra completes 3 months of work in 2 days with Codex",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
-      }
-    },
-    {
-      "story_id": "story_a714eb25c18c",
-      "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "primary_url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "be2b14f9a25a9b5f406876d74223606b8b8adb55",
-          "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "title_zh": "欢迎Qwen 4：尖端智能设备",
-          "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "title_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qwen4",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "be2b14f9a25a9b5f406876d74223606b8b8adb55",
-          "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "title_zh": "欢迎Qwen 4：尖端智能设备",
-          "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "title_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qwen4",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8073,
-      "importance": 0.8073,
-      "importance_score": 0.8073,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7075,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T00:00:00Z",
-      "latest_at": "2026-12-04T00:00:00Z",
-      "primary_item": {
-        "id": "be2b14f9a25a9b5f406876d74223606b8b8adb55",
-        "title": "欢迎Qwen 4：尖端智能设备 / Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "title_zh": "欢迎Qwen 4：尖端智能设备",
-        "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "title_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qwen4",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -748,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8415,
-      "importance": 0.8415,
-      "importance_score": 0.8415,
+      "score": 0.8305,
+      "importance": 0.8305,
+      "importance_score": 0.8305,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9862,
+        "recency": 0.9252,
         "story_heat": 0.0
       },
       "category": "official",
@@ -783,7 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -835,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7362,
-      "importance": 0.7362,
-      "importance_score": 0.7362,
+      "score": 0.727,
+      "importance": 0.727,
+      "importance_score": 0.727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8256,
+        "recency": 0.7746,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -868,7 +607,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -920,15 +659,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8294,
-      "importance": 0.8294,
-      "importance_score": 0.8294,
+      "score": 0.8192,
+      "importance": 0.8192,
+      "importance_score": 0.8192,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.919,
+        "recency": 0.8622,
         "story_heat": 0.0
       },
       "category": "official",
@@ -955,7 +694,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1007,15 +746,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7362,
-      "importance": 0.7362,
-      "importance_score": 0.7362,
+      "score": 0.727,
+      "importance": 0.727,
+      "importance_score": 0.727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8256,
+        "recency": 0.7746,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1040,7 +779,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1092,15 +831,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7362,
-      "importance": 0.7362,
-      "importance_score": 0.7362,
+      "score": 0.727,
+      "importance": 0.727,
+      "importance_score": 0.727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8256,
+        "recency": 0.7746,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1125,7 +864,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1177,15 +916,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.811,
-      "importance": 0.811,
-      "importance_score": 0.811,
+      "score": 0.802,
+      "importance": 0.802,
+      "importance_score": 0.802,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8169,
+        "recency": 0.7664,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1212,7 +951,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1264,15 +1003,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7362,
-      "importance": 0.7362,
-      "importance_score": 0.7362,
+      "score": 0.727,
+      "importance": 0.727,
+      "importance_score": 0.727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8256,
+        "recency": 0.7746,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1297,213 +1036,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
-      }
-    },
-    {
-      "story_id": "story_6bbab6dffc65",
-      "title": "深入探讨 Grok Bot 1.0 / Deep Dive on Grok Bot 1.0",
-      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
-      "primary_url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
-      "source": "Follow Builders · Podcast · Latent Space",
-      "source_name": "Follow Builders",
-      "sources": [
-        {
-          "id": "23963222434783c2a0a00388c7a288209e937343",
-          "title": "深入探讨 Grok Bot 1.0 / Deep Dive on Grok Bot 1.0",
-          "title_zh": "深入探讨 Grok Bot 1.0",
-          "title_en": "Deep Dive on Grok Bot 1.0",
-          "title_original": "Deep Dive on Grok Bot 1.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
-          "source": "Follow Builders · Podcast · Latent Space",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-04T04:16:07Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c0eb5b4bb6759102e3c3c07b62063f8b3e9a44ac",
-          "title": "斯坦福大学讲座：Don Knuth 博士 – Claude和计算机编程艺术 / Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "title_zh": "斯坦福大学讲座：Don Knuth 博士 – Claude和计算机编程艺术",
-          "title_en": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "title_original": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T01:36:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Follow Builders · Podcast · Latent Space",
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "23963222434783c2a0a00388c7a288209e937343",
-          "title": "深入探讨 Grok Bot 1.0 / Deep Dive on Grok Bot 1.0",
-          "title_zh": "深入探讨 Grok Bot 1.0",
-          "title_en": "Deep Dive on Grok Bot 1.0",
-          "title_original": "Deep Dive on Grok Bot 1.0",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
-          "source": "Follow Builders · Podcast · Latent Space",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-04T04:16:07Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c0eb5b4bb6759102e3c3c07b62063f8b3e9a44ac",
-          "title": "斯坦福大学讲座：Don Knuth 博士 – Claude和计算机编程艺术 / Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "title_zh": "斯坦福大学讲座：Don Knuth 博士 – Claude和计算机编程艺术",
-          "title_en": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "title_original": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T01:36:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6338,
-      "importance": 0.6338,
-      "importance_score": 0.6338,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5832,
-        "source_tier": 0.62,
-        "ai_relevance": 0.81,
-        "recency": 0.7525,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T01:36:36Z",
-      "latest_at": "2026-12-04T04:16:07Z",
-      "primary_item": {
-        "id": "23963222434783c2a0a00388c7a288209e937343",
-        "title": "深入探讨 Grok Bot 1.0 / Deep Dive on Grok Bot 1.0",
-        "title_zh": "深入探讨 Grok Bot 1.0",
-        "title_en": "Deep Dive on Grok Bot 1.0",
-        "title_original": "Deep Dive on Grok Bot 1.0",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
-        "source": "Follow Builders · Podcast · Latent Space",
-        "source_name": "Follow Builders"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
-      }
-    },
-    {
-      "story_id": "story_ade35ede1f9b",
-      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "primary_url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-          "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
-          "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-          "title_original": "GitHub Copilot server-to-server authentication is now generally available",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T01:29:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-          "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-          "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
-          "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-          "title_original": "GitHub Copilot server-to-server authentication is now generally available",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T01:29:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8021,
-      "importance": 0.8021,
-      "importance_score": 0.8021,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7229,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T01:29:34Z",
-      "latest_at": "2026-12-04T01:29:34Z",
-      "primary_item": {
-        "id": "9af14a0315a96e3fbb52b04fc003156282015115",
-        "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
-        "title_zh": "GitHub Copilot 服务器到服务器身份验证现已普遍可用",
-        "title_en": "GitHub Copilot server-to-server authentication is now generally available",
-        "title_original": "GitHub Copilot server-to-server authentication is now generally available",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1555,15 +1088,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7362,
-      "importance": 0.7362,
-      "importance_score": 0.7362,
+      "score": 0.727,
+      "importance": 0.727,
+      "importance_score": 0.727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8256,
+        "recency": 0.7746,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1588,7 +1121,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1612,7 +1145,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-02T17:19:13Z",
-          "updated_at": "2026-12-04T23:46:05Z",
+          "updated_at": "2026-12-05T04:23:07Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1651,7 +1184,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-02T17:19:13Z",
-          "updated_at": "2026-12-04T23:46:05Z",
+          "updated_at": "2026-12-05T04:23:07Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1673,15 +1206,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5937,
-      "importance": 0.5937,
-      "importance_score": 0.5937,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9972,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1689,7 +1222,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-04T13:46:15.027000Z",
-      "latest_at": "2026-12-04T23:46:05Z",
+      "latest_at": "2026-12-05T04:23:07Z",
       "primary_item": {
         "id": "746f878c559caf9414209af270b81fdcd48e6d0c",
         "title": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度 / Google Search Console AI Insights — Track your website's visibility in Google AI Search",
@@ -1706,7 +1239,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     },
     {
@@ -1758,15 +1291,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7362,
-      "importance": 0.7362,
-      "importance_score": 0.7362,
+      "score": 0.727,
+      "importance": 0.727,
+      "importance_score": 0.727,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8256,
+        "recency": 0.7746,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1791,7 +1324,762 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T00:03:18.940184Z"
+        "scored_at": "2026-12-05T04:32:28.840856Z"
+      }
+    },
+    {
+      "story_id": "story_117f73b38e14",
+      "title": "Claude 仍会被旧的越狱漏洞骗过",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "primary_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "spectrum.ieee.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_en": null,
+          "title_original": "Claude 仍会被旧的越狱漏洞骗过",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "spectrum.ieee.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T19:43:42.357000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_en": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "title_original": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T18:03:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
+          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_en": "Claude still falls for old jailbreak exploits",
+          "title_original": "Claude still falls for old jailbreak exploits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T18:03:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
+          "title": "Claude仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
+          "title_zh": "Claude仍然沉迷于旧的越狱漏洞",
+          "title_en": "Claude still falls for old jailbreak exploits",
+          "title_original": "Claude still falls for old jailbreak exploits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T18:03:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "spectrum.ieee.org"
+      ],
+      "items": [
+        {
+          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_en": null,
+          "title_original": "Claude 仍会被旧的越狱漏洞骗过",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "spectrum.ieee.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T19:43:42.357000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f00e04996b6288f048d22fb6148f3ec4ea8864dd",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_en": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "title_original": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T18:03:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
+          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
+          "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+          "title_en": "Claude still falls for old jailbreak exploits",
+          "title_original": "Claude still falls for old jailbreak exploits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T18:03:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
+          "title": "Claude仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
+          "title_zh": "Claude仍然沉迷于旧的越狱漏洞",
+          "title_en": "Claude still falls for old jailbreak exploits",
+          "title_original": "Claude still falls for old jailbreak exploits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T18:03:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5747,
+      "importance": 0.5747,
+      "importance_score": 0.5747,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8825,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T18:03:19Z",
+      "latest_at": "2026-12-04T19:43:42.357000Z",
+      "primary_item": {
+        "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
+        "title": "Claude 仍会被旧的越狱漏洞骗过",
+        "title_zh": "Claude 仍会被旧的越狱漏洞骗过",
+        "title_en": null,
+        "title_original": "Claude 仍会被旧的越狱漏洞骗过",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "source": "spectrum.ieee.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T04:32:28.840856Z"
+      }
+    },
+    {
+      "story_id": "story_66052d903785",
+      "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "primary_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "title_en": null,
+          "title_original": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T04:13:38.110000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "be007adcd39a9c0a2006a4db77055b9ad16c8dae",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T01:56:13Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_zh": null,
+          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50769342",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T01:56:13Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "title_en": null,
+          "title_original": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T04:13:38.110000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "be007adcd39a9c0a2006a4db77055b9ad16c8dae",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T01:56:13Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_zh": null,
+          "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50769342",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T01:56:13Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5704,
+      "importance": 0.5704,
+      "importance_score": 0.5704,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9978,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T01:56:13Z",
+      "latest_at": "2026-12-05T04:13:38.110000Z",
+      "primary_item": {
+        "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
+        "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+        "title_zh": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+        "title_en": null,
+        "title_original": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T04:32:28.840856Z"
+      }
+    },
+    {
+      "story_id": "story_5dc5b595670e",
+      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "primary_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "source": "www.newscientist.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "title_en": null,
+          "title_original": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "www.newscientist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:41:34.468000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "82a9394c17a7824ed5a1dfd76a9f89db56e25899",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_original": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T22:01:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f37f5f356161936fbf2d564762533e07050d31a7",
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_zh": null,
+          "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_original": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50767519",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T22:01:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.newscientist.com"
+      ],
+      "items": [
+        {
+          "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "title_en": null,
+          "title_original": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "www.newscientist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:41:34.468000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "82a9394c17a7824ed5a1dfd76a9f89db56e25899",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_original": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T22:01:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f37f5f356161936fbf2d564762533e07050d31a7",
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_zh": null,
+          "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_original": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50767519",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T22:01:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.569,
+      "importance": 0.569,
+      "importance_score": 0.569,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9901,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T22:01:24Z",
+      "latest_at": "2026-12-05T03:41:34.468000Z",
+      "primary_item": {
+        "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+        "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+        "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+        "title_en": null,
+        "title_original": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+        "source": "www.newscientist.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T04:32:28.840856Z"
+      }
+    },
+    {
+      "story_id": "story_563f6cfc3756",
+      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+      "url": "https://echo.ls/dots-cwc",
+      "primary_url": "https://echo.ls/dots-cwc",
+      "source": "echo.ls",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_en": null,
+          "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://echo.ls/dots-cwc",
+          "source": "echo.ls",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:05:36.752000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d4ea1ebc351d3da06f47fba8e07bb8b758cbda29",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
+          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_en": "My OpenAI Dot made a discovery without me asking",
+          "title_original": "My OpenAI Dot made a discovery without me asking",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://echo.ls/dots-cwc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T00:32:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "title_zh": null,
+          "title_en": "My OpenAI Dot made a discovery without me asking",
+          "title_original": "My OpenAI Dot made a discovery without me asking",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T00:32:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "echo.ls",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_en": null,
+          "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://echo.ls/dots-cwc",
+          "source": "echo.ls",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:05:36.752000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d4ea1ebc351d3da06f47fba8e07bb8b758cbda29",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
+          "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "title_en": "My OpenAI Dot made a discovery without me asking",
+          "title_original": "My OpenAI Dot made a discovery without me asking",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://echo.ls/dots-cwc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T00:32:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "title_zh": null,
+          "title_en": "My OpenAI Dot made a discovery without me asking",
+          "title_original": "My OpenAI Dot made a discovery without me asking",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T00:32:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.565,
+      "importance": 0.565,
+      "importance_score": 0.565,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9675,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T00:32:42Z",
+      "latest_at": "2026-12-05T02:05:36.752000Z",
+      "primary_item": {
+        "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+        "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+        "title_zh": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+        "title_en": null,
+        "title_original": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://echo.ls/dots-cwc",
+        "source": "echo.ls",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T04:32:28.840856Z"
+      }
+    },
+    {
+      "story_id": "story_576bd1339d4b",
+      "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "primary_url": "https://www.producthunt.com/products/mozilla-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
+          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
+          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
+          "summary": "Every model and tool your agents need",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-07-02T13:33:06Z",
+          "updated_at": "2026-12-05T04:13:59Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
+          "title": "Otari by Mozilla AI",
+          "title_zh": null,
+          "title_en": "Otari by Mozilla AI",
+          "title_original": "Otari by Mozilla AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T13:46:15.027000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
+          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
+          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
+          "summary": "Every model and tool your agents need",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-07-02T13:33:06Z",
+          "updated_at": "2026-12-05T04:13:59Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
+          "title": "Otari by Mozilla AI",
+          "title_zh": null,
+          "title_en": "Otari by Mozilla AI",
+          "title_original": "Otari by Mozilla AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T13:46:15.027000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9979,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T13:46:15.027000Z",
+      "latest_at": "2026-12-05T04:13:59Z",
+      "primary_item": {
+        "id": "91fd68037552bb67acedd148ecb9af6861819fec",
+        "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+        "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+        "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
+        "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
+        "summary": "Every model and tool your agents need",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/mozilla-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T04:32:28.840856Z"
       }
     }
   ]
