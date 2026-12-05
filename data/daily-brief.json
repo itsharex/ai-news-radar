@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:22:50.153819Z",
+  "generated_at": "2026-12-05T10:49:55.951874Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8377,
-      "importance": 0.8377,
-      "importance_score": 0.8377,
+      "score": 0.823,
+      "importance": 0.823,
+      "importance_score": 0.823,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9205,
+        "recency": 0.8386,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8295,
-      "importance": 0.8295,
-      "importance_score": 0.8295,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8303,
+        "recency": 0.7564,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8225,
-      "importance": 0.8225,
-      "importance_score": 0.8225,
+      "score": 0.8091,
+      "importance": 0.8091,
+      "importance_score": 0.8091,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8363,
+        "recency": 0.7619,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8336,
-      "importance": 0.8336,
-      "importance_score": 0.8336,
+      "score": 0.8192,
+      "importance": 0.8192,
+      "importance_score": 0.8192,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8976,
+        "recency": 0.8177,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -400,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8311,
-      "importance": 0.8311,
-      "importance_score": 0.8311,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9284,
+        "recency": 0.8458,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -487,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8305,
-      "importance": 0.8305,
-      "importance_score": 0.8305,
+      "score": 0.8157,
+      "importance": 0.8157,
+      "importance_score": 0.8157,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9252,
+        "recency": 0.8429,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,92 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
-      }
-    },
-    {
-      "story_id": "story_528600f2807f",
-      "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-      "url": "https://www.aibase.com/news/32712",
-      "primary_url": "https://www.aibase.com/news/32712",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "title_zh": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "title_en": null,
-          "title_original": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32712",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "title_zh": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "title_en": null,
-          "title_original": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32712",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.727,
-      "importance": 0.727,
-      "importance_score": 0.727,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7746,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T10:41:32.974420Z",
-      "latest_at": "2026-12-04T10:41:32.974420Z",
-      "primary_item": {
-        "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-        "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-        "title_zh": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-        "title_en": null,
-        "title_original": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32712",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -659,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8192,
-      "importance": 0.8192,
-      "importance_score": 0.8192,
+      "score": 0.8054,
+      "importance": 0.8054,
+      "importance_score": 0.8054,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8622,
+        "recency": 0.7855,
         "story_heat": 0.0
       },
       "category": "official",
@@ -694,434 +609,361 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
-      "story_id": "story_fc449d879422",
-      "title": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-      "url": "https://www.aibase.com/news/32717",
-      "primary_url": "https://www.aibase.com/news/32717",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_e9a136ad91f2",
+      "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
       "sources": [
         {
-          "id": "efdfdc2111cbfaf9cf58ca08cd162bfd7b83b30e",
-          "title": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-          "title_zh": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-          "title_en": null,
-          "title_original": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
+          "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
+          "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_zh": null,
+          "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费Claude代码 / Alishahryar1 /      free-claude-code",
+          "title_zh": "Alisahryar1 / 免费Claude代码",
+          "title_en": "Alishahryar1 /      free-claude-code",
+          "title_original": "Alishahryar1 /      free-claude-code",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32717",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T10:54:53.334000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "GitHub Trending",
+        "github"
       ],
       "items": [
         {
-          "id": "efdfdc2111cbfaf9cf58ca08cd162bfd7b83b30e",
-          "title": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-          "title_zh": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-          "title_en": null,
-          "title_original": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
+          "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
+          "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_zh": null,
+          "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费Claude代码 / Alishahryar1 /      free-claude-code",
+          "title_zh": "Alisahryar1 / 免费Claude代码",
+          "title_en": "Alishahryar1 /      free-claude-code",
+          "title_original": "Alishahryar1 /      free-claude-code",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32717",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T10:54:53.334000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.727,
-      "importance": 0.727,
-      "importance_score": 0.727,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7746,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T10:41:32.974420Z",
-      "latest_at": "2026-12-04T10:41:32.974420Z",
+      "earliest_at": "2026-12-05T10:49:55.951874Z",
+      "latest_at": "2026-12-05T10:54:53.334000Z",
       "primary_item": {
-        "id": "efdfdc2111cbfaf9cf58ca08cd162bfd7b83b30e",
-        "title": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-        "title_zh": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-        "title_en": null,
-        "title_original": "GPT-6.2 反响平平拖累增长，曝 OpenAI 四季度营收落后内部目标",
-        "summary": null,
+        "id": "9303d73b1ebca9745ee87a9e3de20b42e58cd361",
+        "title": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "title_zh": null,
+        "title_en": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "title_original": "Alishahryar1/free-claude-code — Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "summary": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32717",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
-      "story_id": "story_aad754675cd3",
-      "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-      "url": "https://www.aibase.com/news/32711",
-      "primary_url": "https://www.aibase.com/news/32711",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_576bd1339d4b",
+      "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+      "url": "https://www.producthunt.com/products/mozilla-ai",
+      "primary_url": "https://www.producthunt.com/products/mozilla-ai",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "d83592cf2c3f585d7843f825560a84807fb0649f",
-          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-          "title_zh": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-          "title_en": null,
-          "title_original": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
+          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
+          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
+          "summary": "Every model and tool your agents need",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-07-02T13:33:06Z",
+          "updated_at": "2026-12-05T10:50:37Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
+          "title": "Otari by Mozilla AI",
+          "title_zh": null,
+          "title_en": "Otari by Mozilla AI",
+          "title_original": "Otari by Mozilla AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32711",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T13:46:15.027000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Product Hunt",
+        "producthunt"
       ],
       "items": [
         {
-          "id": "d83592cf2c3f585d7843f825560a84807fb0649f",
-          "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-          "title_zh": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-          "title_en": null,
-          "title_original": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
+          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
+          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
+          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
+          "summary": "Every model and tool your agents need",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-07-02T13:33:06Z",
+          "updated_at": "2026-12-05T10:50:37Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
+          "title": "Otari by Mozilla AI",
+          "title_zh": null,
+          "title_en": "Otari by Mozilla AI",
+          "title_original": "Otari by Mozilla AI",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32711",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
+          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T13:46:15.027000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.727,
-      "importance": 0.727,
-      "importance_score": 0.727,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7746,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T10:41:32.974420Z",
-      "latest_at": "2026-12-04T10:41:32.974420Z",
+      "earliest_at": "2026-12-04T13:46:15.027000Z",
+      "latest_at": "2026-12-05T10:50:37Z",
       "primary_item": {
-        "id": "d83592cf2c3f585d7843f825560a84807fb0649f",
-        "title": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-        "title_zh": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-        "title_en": null,
-        "title_original": "Google Gemini Tasks 智能体向全球 190 个国家和地区免费开放",
-        "summary": null,
+        "id": "91fd68037552bb67acedd148ecb9af6861819fec",
+        "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
+        "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
+        "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
+        "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
+        "summary": "Every model and tool your agents need",
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32711",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://www.producthunt.com/products/mozilla-ai",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
-      "story_id": "story_d04ff5aabf1c",
-      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_3d9f904603f2",
+      "title": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南 / figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "primary_url": "https://github.com/figma/mcp-server-guide",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
       "sources": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "id": "f774cc562e427a2274f0e11d3e17a0cd53e8bb29",
+          "title": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南 / figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+          "title_zh": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南",
+          "title_en": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+          "title_original": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+          "summary": "A guide on how to use the Figma MCP server",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5ecb478972f4dbcbacae9b3e2b7dd1400eef027f",
+          "title": "Figma / mcp 服务器指南 / figma /      mcp-server-guide",
+          "title_zh": "Figma / mcp 服务器指南",
+          "title_en": "figma /      mcp-server-guide",
+          "title_original": "figma /      mcp-server-guide",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T10:54:53.334000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "GitHub Changelog"
+        "GitHub Trending",
+        "github"
       ],
       "items": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-          "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+          "id": "f774cc562e427a2274f0e11d3e17a0cd53e8bb29",
+          "title": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南 / figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+          "title_zh": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南",
+          "title_en": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+          "title_original": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+          "summary": "A guide on how to use the Figma MCP server",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5ecb478972f4dbcbacae9b3e2b7dd1400eef027f",
+          "title": "Figma / mcp 服务器指南 / figma /      mcp-server-guide",
+          "title_zh": "Figma / mcp 服务器指南",
+          "title_en": "figma /      mcp-server-guide",
+          "title_original": "figma /      mcp-server-guide",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T10:54:53.334000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.802,
-      "importance": 0.802,
-      "importance_score": 0.802,
-      "importance_label": "官方更新",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7664,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "official",
+      "category": "watch",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T09:57:29Z",
-      "latest_at": "2026-12-04T09:57:29Z",
+      "earliest_at": "2026-12-05T10:49:55.951874Z",
+      "latest_at": "2026-12-05T10:54:53.334000Z",
       "primary_item": {
-        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "title_zh": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-        "title_en": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "title_original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "summary": null,
+        "id": "f774cc562e427a2274f0e11d3e17a0cd53e8bb29",
+        "title": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南 / figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+        "title_zh": "Figma/mcp-server-guide — 有关如何使用 Figma MCP 服务器的指南",
+        "title_en": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+        "title_original": "figma/mcp-server-guide — A guide on how to use the Figma MCP server",
+        "summary": "A guide on how to use the Figma MCP server",
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://github.com/figma/mcp-server-guide",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
-      }
-    },
-    {
-      "story_id": "story_ff7d37150adf",
-      "title": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-      "url": "https://www.aibase.com/news/32715",
-      "primary_url": "https://www.aibase.com/news/32715",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c52bfd9fd4f5b8689894d60a8a35170483017a8f",
-          "title": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-          "title_zh": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-          "title_en": null,
-          "title_original": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32715",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c52bfd9fd4f5b8689894d60a8a35170483017a8f",
-          "title": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-          "title_zh": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-          "title_en": null,
-          "title_original": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32715",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.727,
-      "importance": 0.727,
-      "importance_score": 0.727,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7746,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T10:41:32.974420Z",
-      "latest_at": "2026-12-04T10:41:32.974420Z",
-      "primary_item": {
-        "id": "c52bfd9fd4f5b8689894d60a8a35170483017a8f",
-        "title": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-        "title_zh": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-        "title_en": null,
-        "title_original": "OpenAI 被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32715",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
-      }
-    },
-    {
-      "story_id": "story_b6c6e34589d8",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "title_zh": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "title_en": null,
-          "title_original": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "title_zh": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "title_en": null,
-          "title_original": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.727,
-      "importance": 0.727,
-      "importance_score": 0.727,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7746,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T10:41:32.974420Z",
-      "latest_at": "2026-12-04T10:41:32.974420Z",
-      "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "title_zh": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "title_en": null,
-        "title_original": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -1145,7 +987,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-02T17:19:13Z",
-          "updated_at": "2026-12-05T04:23:07Z",
+          "updated_at": "2026-12-05T10:12:17Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1184,7 +1026,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-02T17:19:13Z",
-          "updated_at": "2026-12-05T04:23:07Z",
+          "updated_at": "2026-12-05T10:12:17Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1206,15 +1048,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5926,
+      "importance": 0.5926,
+      "importance_score": 0.5926,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.991,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1222,7 +1064,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-04T13:46:15.027000Z",
-      "latest_at": "2026-12-05T04:23:07Z",
+      "latest_at": "2026-12-05T10:12:17Z",
       "primary_item": {
         "id": "746f878c559caf9414209af270b81fdcd48e6d0c",
         "title": "Google Search Console AI Insights — 跟踪您的网站在 Google AI 搜索中的可见度 / Google Search Console AI Insights — Track your website's visibility in Google AI Search",
@@ -1239,92 +1081,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
-      }
-    },
-    {
-      "story_id": "story_ac67281e6687",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "title_zh": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "title_en": null,
-          "title_original": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "title_zh": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "title_en": null,
-          "title_original": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:41:32.974420Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.727,
-      "importance": 0.727,
-      "importance_score": 0.727,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7746,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T10:41:32.974420Z",
-      "latest_at": "2026-12-04T10:41:32.974420Z",
-      "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "title_zh": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "title_en": null,
-        "title_original": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -1475,15 +1232,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5747,
-      "importance": 0.5747,
-      "importance_score": 0.5747,
+      "score": 0.5605,
+      "importance": 0.5605,
+      "importance_score": 0.5605,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8825,
+        "recency": 0.804,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1508,7 +1265,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -1553,8 +1310,8 @@
         },
         {
           "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_zh": null,
+          "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
           "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "summary": null,
@@ -1609,8 +1366,8 @@
         },
         {
           "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "title_zh": null,
+          "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "title_zh": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
           "title_en": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "title_original": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "summary": null,
@@ -1626,15 +1383,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5704,
-      "importance": 0.5704,
-      "importance_score": 0.5704,
+      "score": 0.5544,
+      "importance": 0.5544,
+      "importance_score": 0.5544,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9978,
+        "recency": 0.909,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1659,7 +1416,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -1704,8 +1461,8 @@
         },
         {
           "id": "f37f5f356161936fbf2d564762533e07050d31a7",
-          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-          "title_zh": null,
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题",
           "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "title_original": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "summary": null,
@@ -1760,8 +1517,8 @@
         },
         {
           "id": "f37f5f356161936fbf2d564762533e07050d31a7",
-          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-          "title_zh": null,
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "title_zh": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题",
           "title_en": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "title_original": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "summary": null,
@@ -1777,15 +1534,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.569,
-      "importance": 0.569,
-      "importance_score": 0.569,
+      "score": 0.5532,
+      "importance": 0.5532,
+      "importance_score": 0.5532,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9901,
+        "recency": 0.902,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1810,7 +1567,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
@@ -1855,8 +1612,8 @@
         },
         {
           "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "title_zh": null,
+          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
+          "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
           "title_en": "My OpenAI Dot made a discovery without me asking",
           "title_original": "My OpenAI Dot made a discovery without me asking",
           "summary": null,
@@ -1911,8 +1668,8 @@
         },
         {
           "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "title_zh": null,
+          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
+          "title_zh": "无需我询问，我的 OpenAI Dot 就有了发现",
           "title_en": "My OpenAI Dot made a discovery without me asking",
           "title_original": "My OpenAI Dot made a discovery without me asking",
           "summary": null,
@@ -1928,15 +1685,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.565,
-      "importance": 0.565,
-      "importance_score": 0.565,
+      "score": 0.5495,
+      "importance": 0.5495,
+      "importance_score": 0.5495,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9675,
+        "recency": 0.8814,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1961,46 +1718,348 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     },
     {
-      "story_id": "story_576bd1339d4b",
-      "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-      "url": "https://www.producthunt.com/products/mozilla-ai",
-      "primary_url": "https://www.producthunt.com/products/mozilla-ai",
+      "story_id": "story_a2551dffc3e1",
+      "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+      "url": "https://an.dywa.ng/ecc.html",
+      "primary_url": "https://an.dywa.ng/ecc.html",
+      "source": "an.dywa.ng",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "title_en": null,
+          "title_original": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "an.dywa.ng",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T17:02:10.857000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f5656990957888577065531795fe5e913359f9c6",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T16:00:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "52c376d2296f956d6e3aa13da98c176c4692e9cc",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
+          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50762585",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T16:00:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "an.dywa.ng",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "title_en": null,
+          "title_original": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "an.dywa.ng",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T17:02:10.857000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f5656990957888577065531795fe5e913359f9c6",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T16:00:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "52c376d2296f956d6e3aa13da98c176c4692e9cc",
+          "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？ / Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
+          "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "title_original": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50762585",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T16:00:11Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.53,
+      "importance": 0.53,
+      "importance_score": 0.53,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7734,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T16:00:11Z",
+      "latest_at": "2026-12-04T17:02:10.857000Z",
+      "primary_item": {
+        "id": "1abff0f71045a13102ffce40c3f4ab295fe1d460",
+        "title": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+        "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+        "title_en": null,
+        "title_original": "AI 是否重新发现了 NSA 自 2015 年以来就已知的一种密码学攻击？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://an.dywa.ng/ecc.html",
+        "source": "an.dywa.ng",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T10:55:24.460182Z"
+      }
+    },
+    {
+      "story_id": "story_b34189e214f1",
+      "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "primary_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
+          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "title_en": null,
+          "title_original": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T16:45:40.109000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4afeb7bfb50c7a42786c8d8753e3826cc7e9b94e",
+          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+          "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售",
+          "title_en": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+          "title_original": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "cc938b5171c96ca0100dcd8a7348d7592cc61b04",
+          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "title_original": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T13:52:04Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "Slashdot",
+        "www.theguardian.com"
+      ],
+      "items": [
+        {
+          "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
+          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "title_en": null,
+          "title_original": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T16:45:40.109000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4afeb7bfb50c7a42786c8d8753e3826cc7e9b94e",
+          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+          "title_zh": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售",
+          "title_en": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+          "title_original": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "cc938b5171c96ca0100dcd8a7348d7592cc61b04",
+          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+          "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "title_original": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T13:52:04Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5295,
+      "importance": 0.5295,
+      "importance_score": 0.5295,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7703,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T13:52:04Z",
+      "latest_at": "2026-12-04T16:45:40.109000Z",
+      "primary_item": {
+        "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
+        "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+        "title_zh": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+        "title_en": null,
+        "title_original": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T10:55:24.460182Z"
+      }
+    },
+    {
+      "story_id": "story_764f773609b2",
+      "title": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序 / AI Mobile Testing — QA agents test and verify your app before every release",
+      "url": "https://www.producthunt.com/products/qa-tech",
+      "primary_url": "https://www.producthunt.com/products/qa-tech",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
-          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
-          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
-          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
-          "summary": "Every model and tool your agents need",
+          "id": "134ed158db6ee9848d18486a76d1a612f1b1285a",
+          "title": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序 / AI Mobile Testing — QA agents test and verify your app before every release",
+          "title_zh": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序",
+          "title_en": "AI Mobile Testing — QA agents test and verify your app before every release",
+          "title_original": "AI Mobile Testing — QA agents test and verify your app before every release",
+          "summary": "QA agents test and verify your app before every release",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/qa-tech",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-07-02T13:33:06Z",
-          "updated_at": "2026-12-05T04:13:59Z",
+          "published_at": "2026-12-01T14:45:19Z",
+          "updated_at": "2026-12-05T07:23:40Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
-          "title": "Otari by Mozilla AI",
-          "title_zh": null,
-          "title_en": "Otari by Mozilla AI",
-          "title_original": "Otari by Mozilla AI",
+          "id": "85af8bcb459f59e16351bd1db5336da3136ece75",
+          "title": "人工智能移动测试 / AI Mobile Testing",
+          "title_zh": "人工智能移动测试",
+          "title_en": "AI Mobile Testing",
+          "title_original": "AI Mobile Testing",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/qa-tech",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T13:46:15.027000Z",
+          "published_at": "2026-12-04T11:14:00.244000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2012,66 +2071,66 @@
       ],
       "items": [
         {
-          "id": "91fd68037552bb67acedd148ecb9af6861819fec",
-          "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-          "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
-          "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
-          "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
-          "summary": "Every model and tool your agents need",
+          "id": "134ed158db6ee9848d18486a76d1a612f1b1285a",
+          "title": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序 / AI Mobile Testing — QA agents test and verify your app before every release",
+          "title_zh": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序",
+          "title_en": "AI Mobile Testing — QA agents test and verify your app before every release",
+          "title_original": "AI Mobile Testing — QA agents test and verify your app before every release",
+          "summary": "QA agents test and verify your app before every release",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/qa-tech",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-07-02T13:33:06Z",
-          "updated_at": "2026-12-05T04:13:59Z",
+          "published_at": "2026-12-01T14:45:19Z",
+          "updated_at": "2026-12-05T07:23:40Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "7a681cf13c0861706060a2a56c992012fb19980e",
-          "title": "Otari by Mozilla AI",
-          "title_zh": null,
-          "title_en": "Otari by Mozilla AI",
-          "title_original": "Otari by Mozilla AI",
+          "id": "85af8bcb459f59e16351bd1db5336da3136ece75",
+          "title": "人工智能移动测试 / AI Mobile Testing",
+          "title_zh": "人工智能移动测试",
+          "title_en": "AI Mobile Testing",
+          "title_original": "AI Mobile Testing",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/mozilla-ai",
+          "url": "https://www.producthunt.com/products/qa-tech",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T13:46:15.027000Z",
+          "published_at": "2026-12-04T11:14:00.244000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5938,
-      "importance": 0.5938,
-      "importance_score": 0.5938,
+      "score": 0.5855,
+      "importance": 0.5855,
+      "importance_score": 0.5855,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9979,
+        "recency": 0.9516,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:46:15.027000Z",
-      "latest_at": "2026-12-05T04:13:59Z",
+      "earliest_at": "2026-12-04T11:14:00.244000Z",
+      "latest_at": "2026-12-05T07:23:40Z",
       "primary_item": {
-        "id": "91fd68037552bb67acedd148ecb9af6861819fec",
-        "title": "Otari by Mozilla AI — 您的代理所需的每个模型和工具 / Otari by Mozilla AI — Every model and tool your agents need",
-        "title_zh": "Otari by Mozilla AI — 您的代理所需的每个模型和工具",
-        "title_en": "Otari by Mozilla AI — Every model and tool your agents need",
-        "title_original": "Otari by Mozilla AI — Every model and tool your agents need",
-        "summary": "Every model and tool your agents need",
+        "id": "134ed158db6ee9848d18486a76d1a612f1b1285a",
+        "title": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序 / AI Mobile Testing — QA agents test and verify your app before every release",
+        "title_zh": "AI 移动测试 — QA 代理在每次发布之前测试和验证您的应用程序",
+        "title_en": "AI Mobile Testing — QA agents test and verify your app before every release",
+        "title_original": "AI Mobile Testing — QA agents test and verify your app before every release",
+        "summary": "QA agents test and verify your app before every release",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/mozilla-ai",
+        "url": "https://www.producthunt.com/products/qa-tech",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -2079,7 +2138,276 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-05T04:32:28.840856Z"
+        "scored_at": "2026-12-05T10:55:24.460182Z"
+      }
+    },
+    {
+      "story_id": "story_5f03e2862dd4",
+      "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "primary_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "source": "www.reddit.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f47b16f6a9d791c5377bf548a9f06e14c040272c",
+          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "title_en": null,
+          "title_original": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "source": "www.reddit.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T14:37:40.361000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "81db134564bdd839f59e36917235649d99adec0c",
+          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T13:35:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "80ac9d4679b2a333d19eb6fb5a446f491f8710e8",
+          "title": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_zh": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）",
+          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50760520",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T13:35:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.reddit.com"
+      ],
+      "items": [
+        {
+          "id": "f47b16f6a9d791c5377bf548a9f06e14c040272c",
+          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "title_en": null,
+          "title_original": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "source": "www.reddit.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T14:37:40.361000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "81db134564bdd839f59e36917235649d99adec0c",
+          "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T13:35:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "80ac9d4679b2a333d19eb6fb5a446f491f8710e8",
+          "title": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单） / Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_zh": "Google 派我去催收：GCP 的 20 分钟 AI 警报延迟了 10 个小时（7.6 万美元账单）",
+          "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "title_original": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50760520",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T13:35:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5253,
+      "importance": 0.5253,
+      "importance_score": 0.5253,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7469,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T13:35:38Z",
+      "latest_at": "2026-12-04T14:37:40.361000Z",
+      "primary_item": {
+        "id": "f47b16f6a9d791c5377bf548a9f06e14c040272c",
+        "title": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+        "title_zh": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+        "title_en": null,
+        "title_original": "Google把我交给了催收部门：GCP的20分钟AI警报晚了10小时才触发（账单7.6万美元）",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+        "source": "www.reddit.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T10:55:24.460182Z"
+      }
+    },
+    {
+      "story_id": "story_c662004646ba",
+      "title": "衡量模型能力以把握前沿发展节奏",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "primary_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "source": "www.anthropic.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "51d0c4005b30423b5ed64cc33ee2a7d1501a95f9",
+          "title": "衡量模型能力以把握前沿发展节奏",
+          "title_zh": "衡量模型能力以把握前沿发展节奏",
+          "title_en": null,
+          "title_original": "衡量模型能力以把握前沿发展节奏",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T23:09:58.795000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f39fb6d0855343d48d1de18bc31ba17587753f6f",
+          "title": "衡量模型能力以把握前沿发展节奏 / Measuring model capabilities for pacing the frontier",
+          "title_zh": "衡量模型能力以把握前沿发展节奏",
+          "title_en": "Measuring model capabilities for pacing the frontier",
+          "title_original": "Measuring model capabilities for pacing the frontier",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T19:32:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "www.anthropic.com"
+      ],
+      "items": [
+        {
+          "id": "51d0c4005b30423b5ed64cc33ee2a7d1501a95f9",
+          "title": "衡量模型能力以把握前沿发展节奏",
+          "title_zh": "衡量模型能力以把握前沿发展节奏",
+          "title_en": null,
+          "title_original": "衡量模型能力以把握前沿发展节奏",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T23:09:58.795000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f39fb6d0855343d48d1de18bc31ba17587753f6f",
+          "title": "衡量模型能力以把握前沿发展节奏 / Measuring model capabilities for pacing the frontier",
+          "title_zh": "衡量模型能力以把握前沿发展节奏",
+          "title_en": "Measuring model capabilities for pacing the frontier",
+          "title_original": "Measuring model capabilities for pacing the frontier",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T19:32:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5179,
+      "importance": 0.5179,
+      "importance_score": 0.5179,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.845,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T19:32:35Z",
+      "latest_at": "2026-12-04T23:09:58.795000Z",
+      "primary_item": {
+        "id": "51d0c4005b30423b5ed64cc33ee2a7d1501a95f9",
+        "title": "衡量模型能力以把握前沿发展节奏",
+        "title_zh": "衡量模型能力以把握前沿发展节奏",
+        "title_en": null,
+        "title_original": "衡量模型能力以把握前沿发展节奏",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "source": "www.anthropic.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-05T10:55:24.460182Z"
       }
     }
   ]
